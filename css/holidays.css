@@ -1,0 +1,98 @@
+/* =========================================================
+   Новогодние каникулы — меню на 1–8 января
+   Подключается после style.css
+   ========================================================= */
+
+/* ---------- Фон раздела покупок ---------- */
+.band--shop::before{background-image:linear-gradient(rgba(8,18,34,.86),rgba(8,18,34,.93)),url("../images/retro-table.jpg")}
+
+/* ---------- «какой сегодня день» на первом экране ---------- */
+.today{margin-top:34px}
+.today[hidden]{display:none}
+.today__cap{font-family:var(--font-script);font-size:clamp(22px,2.2vw,27px);color:var(--gold);line-height:1.2}
+.today__text{max-width:540px;margin-top:10px;font-size:clamp(16.5px,1.45vw,19px);font-weight:700;line-height:1.45;color:var(--ink)}
+.today__text b{color:var(--gold-2)}
+.today .btn{margin-top:14px}
+.today .btn[hidden]{display:none}
+
+/* ---------- Неделя одним взглядом ---------- */
+.week{display:flex;flex-direction:column;gap:8px}
+.week__top,.week__row{display:grid;grid-template-columns:104px minmax(0,1.15fr) minmax(0,1.45fr) 104px;gap:16px;align-items:center}
+.week__top{padding:0 22px 2px;font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.week__row{grid-template-areas:"date theme dish time";padding:14px 22px;border-radius:18px;background:rgba(9,21,40,.9);border:1px solid var(--line);text-decoration:none;color:var(--ink);transition:transform .3s,border-color .3s,box-shadow .3s}
+.week__row:hover{transform:translateY(-3px);border-color:rgba(242,193,78,.65);box-shadow:var(--shadow)}
+.week__date{grid-area:date}
+.week__date b{display:block;font-family:var(--font-display);font-weight:900;font-size:32px;line-height:.95;color:var(--gold-2)}
+.week__date span{font-size:13px;font-weight:800;color:var(--muted)}
+.week__theme{grid-area:theme}
+.week__theme b{display:block;font-family:var(--font-display);font-size:18px;line-height:1.25;color:var(--cream)}
+.week__theme small{display:block;margin-top:2px;font-size:13.5px;font-weight:600;line-height:1.35;color:var(--muted)}
+.week__dish{grid-area:dish;font-size:15px;line-height:1.45}
+.week__time{grid-area:time;display:inline-flex;align-items:center;gap:7px;justify-self:end;padding:8px 13px;border-radius:999px;background:rgba(242,193,78,.12);border:1px solid rgba(242,193,78,.3);color:var(--gold-2);font-size:13.5px;font-weight:800;white-space:nowrap}
+.week__time .ico{width:16px;height:16px;color:var(--gold)}
+
+/* ---------- День каникул ---------- */
+.day{padding:clamp(44px,6vw,80px) 0 clamp(30px,4vw,48px);scroll-margin-top:58px}
+.day--alt{background:rgba(255,255,255,.022)}
+.day__head{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:16px clamp(18px,3vw,34px);align-items:center;margin-bottom:22px}
+.day__num{min-width:108px;padding:16px 20px 14px;border-radius:22px;text-align:center;background:linear-gradient(160deg,rgba(242,193,78,.2),rgba(200,16,46,.14)),var(--card);border:1px solid var(--line)}
+.day__num b{display:block;font-family:var(--font-display);font-weight:900;font-size:54px;line-height:.9;color:var(--gold-2)}
+.day__num span{display:block;margin-top:2px;font-family:var(--font-script);font-size:23px;line-height:1.1;color:var(--cream)}
+.day__num small{display:block;margin-top:6px;font-size:12.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.day__title h2{font-size:clamp(26px,3.6vw,42px);margin-bottom:8px}
+.day__title p{max-width:700px;color:var(--muted);font-size:clamp(15.5px,1.5vw,17.5px)}
+.day__cook{display:inline-flex;align-items:center;gap:8px;justify-self:end;padding:10px 16px;border-radius:999px;background:rgba(242,193,78,.12);border:1px solid rgba(242,193,78,.32);color:var(--gold-2);font-size:14px;font-weight:800;white-space:nowrap}
+.day__cook .ico{width:18px;height:18px;color:var(--gold)}
+.day__menu{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0 0 22px;padding:0}
+.day__menu div{padding:12px 16px 13px;border-radius:14px;background:rgba(9,21,40,.72);border:1px solid rgba(255,255,255,.07)}
+.day__menu dt{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+.day__menu dd{margin:3px 0 0;font-size:14.5px;line-height:1.45;color:var(--ink)}
+.badge--blue{border-color:rgba(124,199,255,.55);color:#d3eaff}
+
+/* ---------- Покупки: две закупки ---------- */
+.trip{margin-bottom:28px}
+.trip:last-child{margin-bottom:0}
+.trip__head{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin-bottom:12px;padding:0 4px}
+.trip__head b{font-family:var(--font-display);font-size:clamp(20px,2.2vw,26px);color:var(--cream)}
+.trip__head>span{font-size:14.5px;font-weight:700;color:var(--muted)}
+.trip__head .trip__tag{padding:4px 12px;border-radius:999px;background:rgba(94,224,160,.13);border:1px solid rgba(94,224,160,.4);color:#b8f3d4;font-size:12.5px;font-weight:800}
+.navlink.is-today::after{content:"";display:inline-block;width:6px;height:6px;margin-left:7px;border-radius:50%;background:var(--red-2);vertical-align:2px}
+
+/* ---------- Адаптивность ---------- */
+@media (max-width:920px){
+  .week__top{display:none}
+  .week__row{grid-template-columns:64px minmax(0,1fr) auto;grid-template-areas:"date theme time" "date dish dish";gap:6px 16px}
+  .week__date b{font-size:28px}
+  .week__date span{display:block;font-size:12px}
+  .week__dish{font-size:14.5px}
+  .week__time{padding:7px 12px}
+}
+@media (max-width:820px){
+  .day__head{grid-template-columns:auto minmax(0,1fr)}
+  .day__cook{grid-column:1 / -1;justify-self:start}
+  .day__num{min-width:88px;padding:12px 16px 10px}
+  .day__num b{font-size:42px}
+  .day__num span{font-size:20px}
+  .day__menu{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  .week__row{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"date time" "theme theme" "dish dish";gap:8px 14px;padding:14px 16px}
+  .week__date{display:flex;align-items:baseline;gap:8px}
+  .week__time{font-size:12.5px}
+  .day__head{grid-template-columns:minmax(0,1fr)}
+  .day__num{display:flex;align-items:baseline;gap:10px;min-width:0;padding:10px 16px;text-align:left}
+  .day__num b{font-size:36px}
+  .day__num span{margin-top:0;font-size:20px}
+  .day__num small{margin:0 0 0 auto}
+}
+
+/* ---------- Печать ---------- */
+@media print{
+  .today,.day__cook{display:none!important}
+  .week__row,.day__menu div{background:#fff!important;border:1px solid #ccc!important;color:#111;break-inside:avoid}
+  .week__date b,.week__theme b,.day__title h2,.day__num b,.trip__head b{color:#111!important}
+  .week__theme small,.week__dish,.week__date span,.day__title p,.day__menu dd,.trip__head>span{color:#222!important}
+  .day--alt{background:#fff}
+  .week{display:grid!important;grid-template-columns:1fr 1fr!important}
+  .week__top{display:none!important}
+}

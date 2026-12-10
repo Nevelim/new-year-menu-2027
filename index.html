@@ -1,0 +1,1366 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Новогодний стол 2027: гусь в духовке и меню на 5 человек</title>
+<meta name="description" content="Новогоднее меню на 5 человек с гусем в духовке в главной роли: 19 блюд и напитков, закуски и салаты с креветками и осьминогом, современная альтернатива оливье, рецепт гуся, калькулятор, план на 31 декабря и список покупок.">
+<meta name="theme-color" content="#0a1628">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8E%84%3C/text%3E%3C/svg%3E">
+<link rel="preload" as="image" href="images/goose-platter.jpg">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<canvas id="bg" aria-hidden="true"></canvas>
+<canvas id="fx" aria-hidden="true"></canvas>
+
+<!-- ===== библиотека иконок и ёлочки ===== -->
+<svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3.2l2.6 5.4 5.9.8-4.3 4.1 1 5.9-5.2-2.8-5.2 2.8 1-5.9L3.5 9.4l5.9-.8z"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19c0-8 4-13 14-14-.5 10-5 14-12 14"/><path d="M5 19c3-5 6-8 10-10"/></symbol>
+  <symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 3.5c1 3.2 4.5 4.8 4.5 9.5a4.5 4.5 0 0 1-9 0c0-2 1-3.2 1.8-4.2.3 1.3 1 2 1.7 2.4C11 9.2 11 6 12 3.5z"/></symbol>
+  <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4"/><path d="M8 14.5a6 6 0 1 1 8 0c-.9.8-1.3 1.6-1.3 2.5H9.3c0-.9-.4-1.7-1.3-2.5z"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2.5"/><path d="M16 8V6.5A2.5 2.5 0 0 0 13.5 4H6.5A2.5 2.5 0 0 0 4 6.5v7A2.5 2.5 0 0 0 6.5 16H8"/></symbol>
+  <symbol id="i-print" viewBox="0 0 24 24"><path d="M7 8V3.5h10V8"/><rect x="3.5" y="8" width="17" height="8.5" rx="2.5"/><rect x="7" y="13.5" width="10" height="7"/></symbol>
+  <symbol id="i-snow" viewBox="0 0 24 24"><path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9"/></symbol>
+  <symbol id="i-firework" viewBox="0 0 24 24"><path d="M12 21v-5M12 16l-3-3M12 16l3-3"/><path d="M12 3.5v2M5.6 6.1l1.4 1.4M18.4 6.1 17 7.5M4 12h2M18 12h2M7.5 12a4.5 4.5 0 0 1 9 0"/></symbol>
+  <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 16v-5a6 6 0 0 1 12 0v5l1.8 2H4.2z"/><path d="M10 21h4"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></symbol>
+  <symbol id="i-hat" viewBox="0 0 24 24"><path d="M6.5 14.5a4 4 0 0 1-.9-7.9 5.5 5.5 0 0 1 10.8 0 4 4 0 0 1-.9 7.9V20h-9z"/></symbol>
+  <symbol id="i-people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M17.5 14.6c2.1.4 3.5 2.1 3.5 4.4"/></symbol>
+  <symbol id="i-chevron" viewBox="0 0 24 24"><path d="M6 9.5l6 6 6-6"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+  <symbol id="i-reset" viewBox="0 0 24 24"><path d="M4.6 12a7.4 7.4 0 1 0 2.2-5.3"/><path d="M6.9 3.4v3.4H3.5"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-spoon" viewBox="0 0 24 24"><path d="M12 21V10"/><path d="M12 3a3 3 0 0 0-3 3c0 1.7 1.3 3 3 3s3-1.3 3-3a3 3 0 0 0-3-3z"/></symbol>
+  <symbol id="i-mandarin" viewBox="0 0 24 24"><circle cx="12" cy="13.5" r="7"/><path d="M12 6.5c.3-2 1.6-3 3.5-3.5M12 6.5C11 5 9.5 4.5 8 4.8"/></symbol>
+  <symbol id="i-tv" viewBox="0 0 24 24"><rect x="3.5" y="7" width="17" height="12" rx="2.5"/><path d="M8.5 3.5 12 7l3.5-3.5"/></symbol>
+  <symbol id="i-goose" viewBox="0 0 24 24"><path d="M4 18c1-5 5-6.5 9-6.5 3 0 4-2 4-5 0-1.6 1.5-2.2 2.6-1.6M17 6h3.5M19.5 9.5c.5 5.5-4 10-9.5 10H4"/></symbol>
+  <symbol id="i-gift" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M4 10h16M12 10v10M12 10c-2 0-4.5-.8-4.5-3A1.9 1.9 0 0 1 12 6.5 1.9 1.9 0 0 1 16.5 7c0 2.2-2.5 3-4.5 3z"/></symbol>
+  <symbol id="i-candle" viewBox="0 0 24 24"><path d="M12 3.5c1.2 1.5 2 2.6 2 3.8a2 2 0 1 1-4 0c0-1.2.8-2.3 2-3.8z"/><rect x="9.5" y="11" width="5" height="9" rx="1.2"/></symbol>
+
+  <symbol id="p-tree" viewBox="0 0 120 170">
+    <defs><linearGradient id="p-tree-g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a9a62"/><stop offset="1" stop-color="#0d4a2c"/></linearGradient></defs>
+    <rect x="53" y="146" width="14" height="20" rx="3" fill="#6b4423"/>
+    <polygon points="60,14 88,62 32,62" fill="url(#p-tree-g)"/>
+    <polygon points="60,46 100,108 20,108" fill="url(#p-tree-g)"/>
+    <polygon points="60,86 112,150 8,150" fill="url(#p-tree-g)"/>
+    <g>
+      <circle class="lt" cx="52" cy="50" r="3.2" style="--d:0s;color:#ff5a6e"/>
+      <circle class="lt" cx="70" cy="56" r="3.2" style="--d:.4s;color:#ffe08a"/>
+      <circle class="lt" cx="44" cy="88" r="3.2" style="--d:.8s;color:#7cc7ff"/>
+      <circle class="lt" cx="76" cy="94" r="3.2" style="--d:1.2s;color:#ff5a6e"/>
+      <circle class="lt" cx="60" cy="74" r="3.2" style="--d:1.6s;color:#ffe08a"/>
+      <circle class="lt" cx="30" cy="134" r="3.2" style="--d:2s;color:#ffe08a"/>
+      <circle class="lt" cx="92" cy="136" r="3.2" style="--d:.2s;color:#7cc7ff"/>
+      <circle class="lt" cx="60" cy="122" r="3.2" style="--d:1s;color:#ff5a6e"/>
+      <circle class="lt" cx="76" cy="110" r="3.2" style="--d:1.8s;color:#ffe08a"/>
+    </g>
+    <path class="star-top" d="M60 0l3.6 7.4 8.2 1.2-5.9 5.7 1.4 8.1L60 18.6l-7.3 3.8 1.4-8.1-5.9-5.7 8.2-1.2z" fill="#ffe08a"/>
+  </symbol>
+</svg>
+
+<!-- ===== навигация ===== -->
+<nav class="topnav" id="topnav" aria-label="Разделы страницы">
+  <div class="wrap topnav__in">
+    <a class="topnav__logo" href="#top"><svg class="ico"><use href="#i-star"/></svg>НГ&nbsp;2027</a>
+    <a class="navlink" href="#menu">Меню</a>
+    <a class="navlink" href="#zakuski">Закуски</a>
+    <a class="navlink" href="#salaty">Салаты</a>
+    <a class="navlink" href="#goose">Гусь</a>
+    <a class="navlink" href="#garnir">Гарниры</a>
+    <a class="navlink" href="#napitki">Напитки</a>
+    <a class="navlink" href="#desert">Десерт</a>
+    <a class="navlink" href="#plan">План</a>
+    <a class="navlink" href="#pokupki">Покупки</a>
+    <a class="navlink" href="#stol">Сервировка</a>
+  </div>
+  <div class="progress" id="progress"></div>
+</nav>
+
+<!-- ===== первый экран ===== -->
+<header class="hero" id="top">
+  <svg class="garland" id="garland" aria-hidden="true"></svg>
+  <svg class="tree tree--l" viewBox="0 0 120 170" aria-hidden="true"><use href="#p-tree"/></svg>
+  <svg class="tree tree--r" viewBox="0 0 120 170" aria-hidden="true"><use href="#p-tree"/></svg>
+
+  <div class="wrap hero__grid">
+    <div class="hero__text">
+      <span class="kicker reveal"><span class="dot"></span>Новогоднее меню на 5 человек · Год Огненной Козы</span>
+      <h1 class="reveal">С Новым <small>2027 годом!</small></h1>
+      <p class="lead reveal">Гусь в духовке с яблоками — и 18 блюд и напитков к нему: закуски с креветками и осьминогом, современные салаты и совсем немного классики. Рецепты на пятерых, план на 31 декабря и список покупок.</p>
+      <div class="hero__cta reveal">
+        <a class="btn btn--primary btn--shine" href="#menu">Смотреть меню</a>
+        <a class="btn btn--ghost" href="#goose">Рецепт гуся</a>
+        <a class="btn btn--ghost" href="#plan">План на 31 декабря</a>
+        <a class="btn btn--ghost" href="kanikuly.html">Меню на каникулы 1–8 января</a>
+      </div>
+      <p class="hero__hint reveal">Нажмите на первый экран — запустится салют</p>
+
+      <div class="count reveal" id="countdown" aria-live="off">
+        <p class="count__cap">До полуночи 1 января осталось:</p>
+        <div class="count__row">
+          <div class="count__box"><span class="count__num" data-u="d">0</span><span class="count__lbl">дн</span></div>
+          <div class="count__box"><span class="count__num" data-u="h">0</span><span class="count__lbl">ч</span></div>
+          <div class="count__box"><span class="count__num" data-u="m">0</span><span class="count__lbl">мин</span></div>
+          <div class="count__box"><span class="count__num" data-u="s">0</span><span class="count__lbl">сек</span></div>
+        </div>
+        <p class="count__done">Уже наступил — с праздником!</p>
+      </div>
+    </div>
+
+    <div class="hero__visual reveal">
+      <figure class="hero__photo">
+        <img src="images/goose-platter.jpg" alt="Румяный запечённый гусь на блюде с жареным картофелем" width="1376" height="920">
+        <svg class="cap" viewBox="0 0 600 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0,0H600V26C570,44 540,18 510,34C480,50 450,22 420,36C390,50 360,16 330,30C300,44 270,20 240,36C210,52 180,18 150,30C120,42 90,16 60,32C30,48 15,24 0,36Z" fill="#fff"/></svg>
+      </figure>
+      <span class="chip chip--1"><svg class="ico"><use href="#i-clock"/></svg>3 ч 10 мин в духовке</span>
+      <span class="chip chip--2"><svg class="ico"><use href="#i-star"/></svg>хрустящая корочка</span>
+      <span class="chip chip--3"><svg class="ico"><use href="#i-people"/></svg>на 5 человек</span>
+
+      <svg class="mascot" viewBox="0 0 220 232" aria-hidden="true">
+        <path class="horn" d="M86 58C68 50 54 36 56 14 66 30 84 38 104 46Z" fill="#c98a2e"/>
+        <path class="horn" d="M134 58c18-8 32-22 30-44-10 16-28 24-48 32z" fill="#c98a2e" style="animation-delay:-2.5s"/>
+        <ellipse cx="56" cy="104" rx="27" ry="12" fill="#fffaf0" transform="rotate(-24 56 104)"/>
+        <ellipse cx="54" cy="104" rx="15" ry="6" fill="#f7b7c2" transform="rotate(-24 54 104)"/>
+        <ellipse cx="164" cy="104" rx="27" ry="12" fill="#fffaf0" transform="rotate(24 164 104)"/>
+        <ellipse cx="166" cy="104" rx="15" ry="6" fill="#f7b7c2" transform="rotate(24 166 104)"/>
+        <g fill="#fffaf0">
+          <circle cx="110" cy="118" r="62"/>
+          <circle cx="62" cy="96" r="24"/><circle cx="158" cy="96" r="24"/>
+          <circle cx="78" cy="64" r="22"/><circle cx="142" cy="64" r="22"/>
+          <circle cx="110" cy="54" r="24"/>
+          <circle cx="56" cy="130" r="20"/><circle cx="164" cy="130" r="20"/>
+          <circle cx="84" cy="162" r="24"/><circle cx="136" cy="162" r="24"/><circle cx="110" cy="170" r="24"/>
+        </g>
+        <ellipse cx="110" cy="140" rx="40" ry="28" fill="#f8e9c9"/>
+        <circle cx="82" cy="136" r="8" fill="#f9a8b4" opacity=".55"/>
+        <circle cx="138" cy="136" r="8" fill="#f9a8b4" opacity=".55"/>
+        <g class="eyes">
+          <circle cx="86" cy="106" r="7" fill="#1d2330"/><circle cx="88.5" cy="103.5" r="2.2" fill="#fff"/>
+          <circle cx="134" cy="106" r="7" fill="#1d2330"/><circle cx="136.5" cy="103.5" r="2.2" fill="#fff"/>
+          <circle class="lid" cx="86" cy="106" r="8.2" fill="#fffaf0"/>
+          <circle class="lid" cx="134" cy="106" r="8.2" fill="#fffaf0"/>
+        </g>
+        <ellipse cx="102" cy="144" rx="3" ry="2.2" fill="#8a6a4a"/>
+        <ellipse cx="118" cy="144" rx="3" ry="2.2" fill="#8a6a4a"/>
+        <path d="M100 154q10 8 20 0" fill="none" stroke="#8a6a4a" stroke-width="2.4" stroke-linecap="round"/>
+        <path d="M58 150q52 62 104 0" fill="none" stroke="#d2143a" stroke-width="5" stroke-linecap="round"/>
+        <path d="M96 170q14 34 28 0z" fill="#fffaf0"/>
+        <g class="bell">
+          <circle cx="110" cy="185" r="3.4" fill="none" stroke="#c98a2e" stroke-width="2"/>
+          <path d="M110 187c-9 0-12 8-12 16l-5 8h34l-5-8c0-8-3-16-12-16z" fill="#f2c14e" stroke="#c98a2e" stroke-width="2" stroke-linejoin="round"/>
+          <circle cx="110" cy="211" r="3.6" fill="#c98a2e"/>
+        </g>
+        <path d="M76 56C82 28 100 6 142 20c-14 10-10 22-6 36z" fill="#d2143a"/>
+        <rect x="64" y="50" width="88" height="18" rx="9" fill="#fff" transform="rotate(-4 108 59)"/>
+        <circle cx="142" cy="19" r="10" fill="#fff"/>
+      </svg>
+    </div>
+  </div>
+
+  <a class="scroll-hint" href="#menu">Листайте вниз <svg class="ico"><use href="#i-chevron"/></svg></a>
+</header>
+
+<main>
+
+<!-- ===== ОБЗОР МЕНЮ ===== -->
+<section class="section band band--menu" id="menu">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">Что будет на столе</div>
+      <h2>Меню на 5 человек</h2>
+      <p>Девятнадцать позиций: пять закусок, три современных салата, гусь, четыре гарнира и соуса, три напитка и три десерта. Креветки и осьминог вместо привычных майонезных салатов — а оливье, шуба и «Гранатовый браслет» остались по желанию.</p>
+      <div class="ornament"><svg class="ico"><use href="#i-snow"/></svg></div>
+    </div>
+
+    <div class="overview">
+      <a class="ov reveal" href="#zakuski">
+        <div class="ov__top"><b>Закуски</b><span class="ov__n">5</span></div>
+        <ol>
+          <li><span>Канапе с красной икрой и сёмгой<em>собрать за час до подачи</em></span></li>
+          <li><span>Нарезка-«ёлочка»: мясо, сыр, виноград<em>можно накануне</em></span></li>
+          <li><span>Ассорти солений<em>огурцы, грибы, капуста, мочёные яблоки</em></span></li>
+          <li><span>Тигровые креветки в чесночном масле<em>горячая, 10 минут</em></span></li>
+          <li><span>Хрустящие осьминожки с айоли<em>горячая, жарить у плиты</em></span></li>
+        </ol>
+      </a>
+      <a class="ov reveal" href="#salaty">
+        <div class="ov__top"><b>Салаты</b><span class="ov__n">3</span></div>
+        <ol>
+          <li><span>«Цезарь» с тигровыми креветками<em>хит последних лет</em></span></li>
+          <li><span>Тёплый салат с осьминогом<em>молодой картофель и оливки</em></span></li>
+          <li><span>Свёкла с козьим сыром и орехами<em>лёгкий, без майонеза</em></span></li>
+        </ol>
+        <p class="ov__more">+ оливье, шуба и «Гранатовый браслет» — по желанию</p>
+      </a>
+      <a class="ov reveal" href="#goose">
+        <div class="ov__top"><b>Горячее</b><span class="ov__n">1</span></div>
+        <ol>
+          <li><span>Гусь в духовке с яблоками и черносливом<em>звезда стола, 3 часа в духовке</em></span></li>
+        </ol>
+      </a>
+      <a class="ov reveal" href="#garnir">
+        <div class="ov__top"><b>Гарниры и соусы</b><span class="ov__n">4</span></div>
+        <ol>
+          <li><span>Картофель в гусином жире<em>с розмарином и чесноком</em></span></li>
+          <li><span>Гречка с грибами и луком<em>классическая пара к гусю</em></span></li>
+          <li><span>Печёные яблоки с мёдом и брусникой<em>и гарнир, и десерт</em></span></li>
+          <li><span>Брусничный соус<em>сварить за 2–3 дня</em></span></li>
+        </ol>
+      </a>
+      <a class="ov reveal" href="#napitki">
+        <div class="ov__top"><b>Напитки</b><span class="ov__n">3</span></div>
+        <ol>
+          <li><span>Шампанское или игристое<em>под бой курантов</em></span></li>
+          <li><span>Глинтвейн<em>с апельсином и корицей</em></span></li>
+          <li><span>Клюквенный морс<em>для детей и тех, кто за рулём</em></span></li>
+        </ol>
+      </a>
+      <a class="ov reveal" href="#desert">
+        <div class="ov__top"><b>Десерт</b><span class="ov__n">3</span></div>
+        <ol>
+          <li><span>Мандариновый чизкейк с желе<em>без выпечки, за день</em></span></li>
+          <li><span>Пряничные козёлки<em>печь и расписывать с детьми</em></span></li>
+          <li><span>Мандарины и «ёлочка» из фруктов<em>главный запах праздника</em></span></li>
+        </ol>
+      </a>
+    </div>
+
+    <div class="stats">
+      <div class="stat reveal"><b>19</b><span>блюд и напитков</span></div>
+      <div class="stat reveal"><b>5</b><span>человек — все рецепты</span></div>
+      <div class="stat reveal"><b>3 ч 10 мин</b><span>гусь в духовке (4 кг)</span></div>
+      <div class="stat reveal"><b>8</b><span>дел можно сделать заранее</span></div>
+    </div>
+
+    <div class="rules">
+      <div class="rule reveal"><span class="rule__ico"><svg class="ico"><use href="#i-leaf"/></svg></span><div><b>К жирному — кислое и свежее</b><p>Гусь — жирная птица, поэтому рядом с ним соленья, брусника, цитрусы и салат с рукколой. Тяжелее не станет, а вкус — ярче.</p></div></div>
+      <div class="rule reveal"><span class="rule__ico"><svg class="ico"><use href="#i-spoon"/></svg></span><div><b>Майонез — только по желанию</b><p>Основные салаты — на оливковом масле, йогурте и лимонном соке: с креветками, осьминогом и козьим сыром. Оливье, шубу и «браслет» мы вынесли в отдельный блок — кто захочет, раскроет.</p></div></div>
+      <div class="rule reveal"><span class="rule__ico"><svg class="ico"><use href="#i-flame"/></svg></span><div><b>Духовка 31-го занята гусём</b><p>Чизкейк, соус, свёкла и крутоны — дела 30 декабря. В праздник в духовке только гусь и картофель, а креветок и осьминога жарим на плите за 20 минут до подачи.</p></div></div>
+      <div class="rule reveal"><span class="rule__ico"><svg class="ico"><use href="#i-people"/></svg></span><div><b>Детям — тот же стол</b><p>Без алкоголя и сырой рыбы: морс, безалкогольное игристое, картофель, хрустящие осьминожки и свёкла с орехами. Креветок и осьминога — только если нет аллергии на морепродукты.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ЗАКУСКИ ===== -->
+<section class="section" id="zakuski">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">Закуски и нарезка</div>
+      <h2>Первое, что пробуют гости</h2>
+      <p>Три холодные закуски, которые ждут гостей прямо на столе, — и две горячие из морепродуктов: креветки и осьминожки по 10–20 минут у плиты.</p>
+    </div>
+
+    <div class="grid">
+      <article class="dish reveal">
+        <div class="dish__media">
+          <img src="images/caviar-canapes.jpg" alt="Канапе с красной икрой и сёмгой на багете" width="1100" height="734" loading="lazy">
+          <span class="badge">закуска</span><span class="badge badge--right"><svg class="ico"><use href="#i-clock"/></svg>20 мин</span>
+        </div>
+        <div class="dish__body">
+          <h3>Канапе с красной икрой и сёмгой</h3>
+          <p class="dish__meta"><span><svg class="ico"><use href="#i-cal"/></svg>собрать за час до подачи</span></p>
+          <p class="dish__desc">Первая закуска, которая исчезает со стола. Два вида: с маслом и сёмгой и со сливочным сыром и икрой — на хрустящем багете.</p>
+          <details>
+            <summary>Рецепт на 5 персон <svg class="ico"><use href="#i-chevron"/></svg></summary>
+            <div class="acc"><div><div class="acc__in">
+              <h4>Состав · 20–25 шт.</h4>
+              <ul class="ing">
+                <li><span>Багет</span><b>1 шт.</b></li>
+                <li><span>Масло сливочное</span><b>100 г</b></li>
+                <li><span>Сливочный сыр</span><b>150 г</b></li>
+                <li><span>Сёмга слабосолёная</span><b>200 г</b></li>
+                <li><span>Икра красная</span><b>1 банка (140 г)</b></li>
+                <li><span>Лимон</span><b>1 шт.</b></li>
+                <li><span>Укроп</span><b>2–3 веточки</b></li>
+              </ul>
+              <h4>Приготовление</h4>
+              <ol class="steps">
+                <li>Багет нарезать ломтиками толщиной 1 см, подсушить 5–6 минут при 180 °C и полностью остудить.</li>
+                <li>Половину ломтиков намазать маслом и выложить сёмгу розочками, остальные — сливочным сыром и икрой.</li>
+                <li>Украсить укропом и тонкими ломтиками лимона, собрать на блюде «ёлочкой».</li>
+              </ol>
+              <p class="tip"><svg class="ico"><use href="#i-bulb"/></svg>Не собирайте заранее — хлеб размокнет. Заготовки держите в холодильнике.</p>
+            </div></div></div>
+          </details>
+        </div>
+      </article>
+
+      <article class="dish reveal">
+        <div class="dish__media" style="--pos:50% 55%">
+          <img src="images/board-tree.jpg" alt="Мясная и сырная нарезка в форме ёлки на деревянной доске" width="1200" height="800" loading="lazy">
+          <span class="badge badge--green">можно накануне</span><span class="badge badge--right"><svg class="ico"><use href="#i-clock"/></svg>25 мин</span>
+        </div>
+        <div class="dish__body">
+          <h3>Нарезка-«ёлочка»</h3>
+          <p class="dish__meta"><span><svg class="ico"><use href="#i-cal"/></svg>31 декабря, за пару часов</span></p>
+          <p class="dish__desc">Мясная и сырная нарезка в форме ёлки на большой доске: выглядит празднично и заменяет четыре отдельных блюда.</p>
+          <details>
+            <summary>Рецепт на 5 персон <svg class="ico"><use href="#i-chevron"/></svg></summary>
+            <div class="acc"><div><div class="acc__in">
+              <h4>Состав</h4>
+              <ul class="ing">
+                <li><span>Буженина</span><b>250 г</b></li>
+                <li><span>Салями</span><b>200 г</b></li>
+                <li><span>Сыр 3–4 видов</span><b>400 г</b></li>
+                <li><span>Виноград</span><b>500 г</b></li>
+                <li><span>Помидоры черри</span><b>300 г</b></li>
+                <li><span>Грецкие орехи</span><b>50 г</b></li>
+                <li><span>Мёд</span><b>2 ст. л.</b></li>
+                <li><span>Крекеры</span><b>1 уп.</b></li>
+                <li><span>Розмарин</span><b>3–4 веточки</b></li>
+              </ul>
+              <h4>Приготовление</h4>
+              <ol class="steps">
+                <li>Веточками розмарина выложить на доске контур ёлки, у основания — «ствол» из крекеров.</li>
+                <li>Верх заполнить кубиками сыра, середину — розочками из салями и буженины, прослоив виноградом и черри.</li>
+                <li>У основания разложить орехи и пиалу с мёдом. Сверху — звезда из жёлтого перца.</li>
+              </ol>
+              <p class="tip"><svg class="ico"><use href="#i-bulb"/></svg>Накройте плёнкой и уберите в холодильник — простоит всю ночь. Козий и овечий сыр в нарезке — привет символу года.</p>
+            </div></div></div>
+          </details>
+        </div>
+      </article>
+
+      <article class="dish reveal">
+        <div class="dish__media">
+          <img src="images/pickles.jpg" alt="Маринованные огурчики на деревянной тарелке" width="1100" height="619" loading="lazy">
+          <span class="badge">закуска</span><span class="badge badge--right"><svg class="ico"><use href="#i-clock"/></svg>10 мин</span>
+        </div>
+        <div class="dish__body">
+          <h3>Ассорти солений</h3>
+          <p class="dish__meta"><span><svg class="ico"><use href="#i-cal"/></svg>в любой момент</span></p>
+          <p class="dish__desc">Хрустящие огурчики, грибы, квашеная капуста с брусникой и мочёные яблоки. К жирному гусю кислые соленья — лучший спутник.</p>
+          <details>
+            <summary>Рецепт на 5 персон <svg class="ico"><use href="#i-chevron"/></svg></summary>
+            <div class="acc"><div><div class="acc__in">
+              <h4>Состав</h4>
+              <ul class="ing">
+                <li><span>Корнишоны маринованные</span><b>1 банка</b></li>
+                <li><span>Капуста квашеная</span><b>500 г</b></li>
+                <li><span>Грибы маринованные</span><b>1 банка</b></li>
+                <li><span>Яблоки мочёные</span><b>3–4 шт.</b></li>
+                <li><span>Лук красный</span><b>1 шт.</b></li>
+                <li><span>Масло подсолнечное нерафинированное</span><b>2 ст. л.</b></li>
+                <li><span>Брусника или клюква</span><b>2 ст. л.</b></li>
+              </ul>
+              <h4>Приготовление</h4>
+              <ol class="steps">
+                <li>Капусту смешать с тонкими полукольцами лука, маслом и ягодами.</li>
+                <li>На большом блюде секторами выложить огурчики, грибы и капусту.</li>
+                <li>Мочёные яблоки нарезать дольками, разложить сверху и украсить укропом.</li>
+              </ol>
+              <p class="tip"><svg class="ico"><use href="#i-bulb"/></svg>Поставьте две вазочки с соленьями по разным краям стола — за ними не придётся тянуться.</p>
+            </div></div></div>
+          </details>
+        </div>
+      </article>
+
+      <article class="dish reveal">
+        <div class="dish__media" style="--pos:50% 45%">
+          <img src="images/garlic-shrimp.jpg" alt="Тигровые креветки в чесночном масле на чёрной тарелке с лимоном и петрушкой" width="1200" height="1044" loading="lazy">
+          <span class="badge badge--red">горячая</span><span class="badge badge--right"><svg class="ico"><use href="#i-clock"/></svg>10 мин</span>
+        </div>
+        <div class="dish__body">
+          <h3>Тигровые креветки в чесночном масле</h3>
+          <p class="dish__meta"><span><svg class="ico"><use href="#i-cal"/></svg>жарить за 25 минут до подачи</span></p>
+          <p class="dish__desc">Самая благодарная горячая закуска: десять минут у плиты, а на столе — как в ресторане. Сок на дне тарелки потом собирают кусочком багета.</p>
+          <details>
+            <summary>Рецепт на 5 персон <svg class="ico"><use href="#i-chevron"/></svg></summary>
+            <div class="acc"><div><div class="acc__in">
+              <h4>Состав</h4>
+              <ul class="ing">
+                <li><span>Креветки тигровые (16/20), в панцире</span><b>800 г</b></li>
+                <li><span>Чеснок</span><b>4 зубчика</b></li>
+                <li><span>Масло сливочное</span><b>50 г</b></li>
+                <li><span>Масло оливковое</span><b>2 ст. л.</b></li>
+                <li><span>Лимон</span><b>1 шт.</b></li>
+                <li><span>Петрушка</span><b>4–5 веточек</b></li>
+                <li><span>Хлопья чили</span><b>щепотка</b></li>
+              </ul>
+              <h4>Приготовление</h4>
+              <ol class="steps">
+                <li>Креветки разморозить в холодильнике и обсушить. Надрезать спинку и удалить кишечную вену — панцирь и хвостик оставьте: за хвостик удобно держать.</li>
+                <li>В широкой сковороде растопить сливочное масло, добавить оливковое и измельчённый чеснок. Прогреть 30–40 секунд: чеснок должен только запахнуть, но не потемнеть.</li>
+                <li>Выложить креветки в один слой и жарить на сильном огне по 2 минуты с каждой стороны. Снять с огня, полить лимонным соком, посыпать петрушкой и хлопьями чили.</li>
+              </ol>
+              <p class="tip"><svg class="ico"><use href="#i-bulb"/></svg>Форма подскажет готовность: креветка согнулась буквой «C» — самое время, свернулась колечком «O» — уже пересушена.</p>
+            </div></div></div>
+          </details>
+        </div>
+      </article>
+
+      <article class="dish reveal">
+        <div class="dish__media" style="--pos:50% 40%">
+          <img src="images/crispy-octopus.jpg" alt="Хрустящие жареные осьминожки с ломтиком лимона и перцем чили" width="720" height="900" loading="lazy">
+          <span class="badge badge--red">горячая</span><span class="badge badge--right"><svg class="ico"><use href="#i-clock"/></svg>20 мин</span>
+        </div>
+        <div class="dish__body">
+          <h3>Хрустящие осьминожки с айоли</h3>
+          <p class="dish__meta"><span><svg class="ico"><use href="#i-cal"/></svg>жарить за час до подачи</span></p>
+          <p class="dish__desc">Маленькие осьминожки в хрустящей панировке панко и чесночный соус айоли. Дети едят их как наггетсы — правда, очень быстро.</p>
+          <details>
+            <summary>Рецепт на 5 персон <svg class="ico"><use href="#i-chevron"/></svg></summary>
+            <div class="acc"><div><div class="acc__in">
+              <h4>Состав</h4>
+              <ul class="ing">
+                <li><span>Осьминожки мини (варёно-мороженые)</span><b>400 г</b></li>
+                <li><span>Яйцо</span><b>1 шт.</b></li>
+                <li><span>Мука</span><b>100 г</b></li>
+                <li><span>Сухари панировочные (панко)</span><b>120 г</b></li>
+                <li><span>Масло растительное для фритюра</span><b>около 400 мл</b></li>
+                <li><span>Лимон</span><b>1 шт.</b></li>
+                <li><span>Майонез (для айоли)</span><b>4 ст. л.</b></li>
+                <li><span>Чеснок (для айоли)</span><b>2 зубчика</b></li>
+              </ul>
+              <h4>Приготовление</h4>
+              <ol class="steps">
+                <li>Осьминожков разморозить в холодильнике и как следует обсушить бумажными полотенцами — это главный секрет хруста. Посолить и поперчить.</li>
+                <li>Три миски: мука, слегка взбитое яйцо и панко. Обвалять осьминожков по очереди, прижимая панировку ладонью.</li>
+                <li>Разогреть масло до 180 °C (кусок хлеба всплывает и румянится за 30 секунд) и жарить порциями по 5–6 штук около 2 минут до золотистого цвета.</li>
+                <li>Класть на бумажные полотенца. Для айоли смешать майонез с чесноком и лимонным соком. Подавать с дольками лимона.</li>
+              </ol>
+              <p class="tip"><svg class="ico"><use href="#i-bulb"/></svg>Не загружайте фритюр: температура масла падает, и панировка впитывает жир. Между порциями дождитесь, пока масло снова нагреется.</p>
+            </div></div></div>
+          </details>
+        </div>
+      </article>
+
+      <article class="dish dish--tip reveal">
+        <svg class="ico tip__bg" aria-hidden="true"><use href="#i-snow"/></svg>
+        <div class="dish__body">
+          <span class="tip__ico"><svg class="ico"><use href="#i-bulb"/></svg></span>
+          <h3>Правило баланса</h3>
+          <p>Гусь — жирная птица, и стол должен это уравновешивать. На каждого гостя — хотя бы одно кислое (соленья, брусника) и одно свежее (руккола, цитрусы, виноград).</p>
+          <p>Холодные закуски выставляются на стол за 30–40 минут до прихода гостей. Горячие — креветки и осьминожки — отдельная история: их жарят за 20 минут до подачи и приносят первыми, пока гусь отдыхает под фольгой.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== САЛАТЫ ===== -->
+<section class="section" id="salaty">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">Салаты</div>
+      <h2>С креветками, осьминогом и козьим сыром</h2>
+      <p>Три салата, а майонеза на все — три ложки: «Цезарь» с тигровыми креветками, тёплый с осьминогом и молодой картошкой, лёгкий со свёклой. Оливье, шуба и «Гранатовый браслет» — ниже, по желанию.</p>
+    </div>
+
+    <div class="grid">
+      <article class="dish reveal">
+        <div class="dish__media">
+          <img src="images/caesar-shrimp.jpg" alt="Салат «Цезарь» с жареными тигровыми креветками, крутонами и пармезаном" width="1200" height="846" loading="lazy">
+          <span class="badge badge--green">хит последних лет</span><span class="badge badge--right"><svg class="ico"><use href="#i-clock"/></svg>20 мин</span>
+        </div>
+        <div class="dish__body">
+          <h3>«Цезарь» с тигровыми креветками</h3>
+          <p class="dish__meta"><span><svg class="ico"><use href="#i-cal"/></svg>крутоны и соус — накануне</span></p>
+          <p class="dish__desc">Хрустящий романо, крутоны и кремовый соус без сырого яйца, а вместо курицы — тигровые креветки. Ресторанный салат, который легко повторить дома.</p>
+          <details>
+            <summary>Рецепт на 5 персон <svg class="ico"><use href="#i-chevron"/></svg></summary>
+            <div class="acc"><div><div class="acc__in">
+              <h4>Состав</h4>
+              <ul class="ing">
+                <li><span>Салат романо (2 небольших кочана)</span><b>300 г</b></li>
+                <li><span>Креветки тигровые, очищенные</span><b>350 г</b></li>
+                <li><span>Помидоры черри</span><b>200 г</b></li>
+                <li><span>Пармезан</span><b>60 г</b></li>
+                <li><span>Багет для крутонов</span><b>½ шт.</b></li>
+                <li><span>Масло оливковое</span><b>3 ст. л.</b></li>
+                <li><span>Майонез</span><b>3 ст. л.</b></li>
+                <li><span>Греческий йогурт</span><b>2 ст. л.</b></li>
+                <li><span>Чеснок</span><b>3 зубчика</b></li>
+                <li><span>Лимон</span><b>1 шт.</b></li>
+                <li><span>Вустерский соус</span><b>несколько капель</b></li>
+              </ul>
+              <h4>Приготовление</h4>
+              <ol class="steps">
+                <li>Накануне: багет нарезать кубиком, сбрызнуть маслом с раздавленным зубчиком чеснока и подсушить 7–8 минут при 160 °C. Остудить и убрать в пакет.</li>
+                <li>Для соуса смешать майонез, йогурт, два измельчённых зубчика чеснока, лимонный сок, две столовые ложки тёртого пармезана и вустерский соус. Убрать в холодильник.</li>
+                <li>Креветки посолить и обжарить на сильном огне по 1,5–2 минуты с каждой стороны. Немного остудить.</li>
+                <li>Романо порвать руками, черри разрезать пополам и перемешать с половиной соуса. Сверху выложить креветки и крутоны, посыпать пармезаном и полить оставшимся соусом.</li>
+              </ol>
+              <p class="tip"><svg class="ico"><use href="#i-bulb"/></svg>Листья должны быть совершенно сухими: капли воды разбавят соус, и он стечёт на дно.</p>
+            </div></div></div>
+          </details>
+        </div>
+      </article>
+
+      <article class="dish reveal">
+        <div class="dish__media">
+          <img src="images/octopus-potato.jpg" alt="Тёплый салат с жареным осьминогом, румяным молодым картофелем и оливками" width="1200" height="800" loading="lazy">
+          <span class="badge">тёплый</span><span class="badge badge--right"><svg class="ico"><use href="#i-clock"/></svg>35 мин</span>
+        </div>
+        <div class="dish__body">
+          <h3>Тёплый салат с осьминогом и картофелем бэби</h3>
+          <p class="dish__meta"><span><svg class="ico"><use href="#i-cal"/></svg>осьминога — из морозилки в холодильник с вечера 30-го</span></p>
+          <p class="dish__desc">Средиземноморская классика, которая на российских столах пока редкость: румяный молодой картофель, щупальца осьминога, оливки каламата и руккола. Подаётся тёплым и обходится без майонеза.</p>
+          <details>
+            <summary>Рецепт на 5 персон <svg class="ico"><use href="#i-chevron"/></svg></summary>
+            <div class="acc"><div><div class="acc__in">
+              <h4>Состав</h4>
+              <ul class="ing">
+                <li><span>Осьминог, щупальца (варёно-мороженые)</span><b>500 г</b></li>
+                <li><span>Картофель молодой (бэби)</span><b>600 г</b></li>
+                <li><span>Руккола</span><b>100 г</b></li>
+                <li><span>Оливки каламата</span><b>100 г</b></li>
+                <li><span>Лук красный</span><b>½ шт.</b></li>
+                <li><span>Чеснок</span><b>2 зубчика</b></li>
+                <li><span>Масло оливковое</span><b>4 ст. л.</b></li>
+                <li><span>Лимон</span><b>1 шт.</b></li>
+                <li><span>Паприка копчёная</span><b>1 ч. л.</b></li>
+                <li><span>Петрушка, крупная соль, перец</span><b>по вкусу</b></li>
+              </ul>
+              <h4>Приготовление</h4>
+              <ol class="steps">
+                <li>Осьминога переложить из морозилки в холодильник с вечера 30 декабря. Обсушить, крупные щупальца нарезать кусочками 2–3 см.</li>
+                <li>Картофель отварить в подсоленной воде около 15 минут до готовности, разрезать пополам и обсушить.</li>
+                <li>Разогреть 3 столовые ложки масла с раздавленным зубчиком чеснока. Выложить картофель срезом вниз и жарить 5–7 минут до румяной корочки.</li>
+                <li>Добавить осьминога, второй измельчённый зубчик чеснока и паприку. Жарить ещё 2–3 минуты, помешивая.</li>
+                <li>Смешать с рукколой, оливками и тонкими полукольцами лука, полить лимонным соком и оставшимся маслом, посыпать петрушкой. Подавать тёплым.</li>
+              </ol>
+              <p class="tip"><svg class="ico"><use href="#i-bulb"/></svg>Главное — не пережарить. Варёно-мороженому осьминогу хватает 2–3 минут на сковороде, иначе он станет «резиновым». Если попался сырой — сначала варите 40–60 минут.</p>
+            </div></div></div>
+          </details>
+        </div>
+      </article>
+
+      <article class="dish reveal">
+        <div class="dish__media">
+          <img src="images/beet-goat-cheese.jpg" alt="Салат из свёклы с козьим сыром, рукколой и грецкими орехами" width="1100" height="629" loading="lazy">
+          <span class="badge badge--green">лёгкий</span><span class="badge badge--right"><svg class="ico"><use href="#i-clock"/></svg>15 мин</span>
+        </div>
+        <div class="dish__body">
+          <h3>Свёкла с козьим сыром и орехами</h3>
+          <p class="dish__meta"><span><svg class="ico"><use href="#i-cal"/></svg>заправить перед подачей</span></p>
+          <p class="dish__desc">Лёгкий салат без майонеза — передышка перед горячим. А козий сыр здесь неслучаен: наступает год Козы.</p>
+          <details>
+            <summary>Рецепт на 5 персон <svg class="ico"><use href="#i-chevron"/></svg></summary>
+            <div class="acc"><div><div class="acc__in">
+              <h4>Состав</h4>
+              <ul class="ing">
+                <li><span>Свёкла</span><b>2–3 шт.</b></li>
+                <li><span>Козий сыр</span><b>150 г</b></li>
+                <li><span>Руккола</span><b>120 г</b></li>
+                <li><span>Грецкие орехи</span><b>50 г</b></li>
+                <li><span>Оливковое масло</span><b>3 ст. л.</b></li>
+                <li><span>Уксус бальзамический</span><b>1 ст. л.</b></li>
+                <li><span>Мёд</span><b>1 ч. л.</b></li>
+                <li><span>Соль, перец</span><b>по вкусу</b></li>
+              </ul>
+              <h4>Приготовление</h4>
+              <ol class="steps">
+                <li>Свёклу запечь в фольге 50–60 минут (можно накануне), остудить и нарезать кружочками. Орехи подсушить на сухой сковороде.</li>
+                <li>Рукколу выложить на блюдо, сверху — свёклу и раскрошенный козий сыр.</li>
+                <li>Взбить масло, уксус и мёд, полить салат, посыпать орехами и перцем — прямо перед подачей.</li>
+              </ol>
+              <p class="tip"><svg class="ico"><use href="#i-bulb"/></svg>Заправляйте только перед подачей: от заправки руккола быстро оседает.</p>
+            </div></div></div>
+          </details>
+        </div>
+      </article>
+
+      <article class="dish dish--tip reveal">
+        <svg class="ico tip__bg" aria-hidden="true"><use href="#i-leaf"/></svg>
+        <div class="dish__body">
+          <span class="tip__ico"><svg class="ico"><use href="#i-bulb"/></svg></span>
+          <h3>Три салата — три характера</h3>
+          <p>Листья с креветками и кремовой заправкой, тёплый с осьминогом на оливковом масле и запечённые овощи с сыром. Ни один не повторяет другой — и ни в одном нет майонезной «шубы».</p>
+          <p>Креветок и осьминога для салатов обжаривайте уже после того, как гусь ушёл отдыхать под фольгу: тогда морепродукты не успеют остыть до подачи.</p>
+        </div>
+      </article>
+    </div>
+
+    <details class="classics reveal" id="classics">
+      <summary>
+        <span class="classics__ico"><svg class="ico"><use href="#i-hat"/></svg></span>
+        <span class="classics__text"><b>Классика по желанию: оливье, шуба и «Гранатовый браслет»</b><small>Для тех, кто без майонезных салатов праздник не признаёт. В основное меню, план и список покупок они не входят — ингредиенты вынесены в конец списка отдельным блоком.</small></span>
+        <svg class="ico classics__chev"><use href="#i-chevron"/></svg>
+      </summary>
+      <div class="acc"><div><div class="acc__in">
+        <div class="grid grid--3">
+          <article class="dish dish--mini">
+            <div class="dish__media">
+              <img src="images/olivier.jpg" alt="Салат оливье в белой миске на новогоднем фоне" width="1100" height="733" loading="lazy">
+              <span class="badge badge--red">классика № 1</span><span class="badge badge--right"><svg class="ico"><use href="#i-clock"/></svg>40 мин</span>
+            </div>
+            <div class="dish__body">
+              <h3>Оливье</h3>
+              <p class="dish__meta"><span><svg class="ico"><use href="#i-cal"/></svg>собрать утром 31-го</span></p>
+              <p class="dish__desc">Главный салат страны. Пропорция проверенная: всего понемногу и поровну, горошка — щедро.</p>
+              <details>
+                <summary>Рецепт на 5 персон <svg class="ico"><use href="#i-chevron"/></svg></summary>
+                <div class="acc"><div><div class="acc__in">
+                  <h4>Состав</h4>
+                  <ul class="ing">
+                    <li><span>Картофель</span><b>4 шт.</b></li>
+                    <li><span>Морковь</span><b>2 шт.</b></li>
+                    <li><span>Яйца</span><b>5 шт.</b></li>
+                    <li><span>Огурцы солёные</span><b>3–4 шт.</b></li>
+                    <li><span>Зелёный горошек</span><b>1 банка</b></li>
+                    <li><span>Курица отварная или колбаса докторская</span><b>300 г</b></li>
+                    <li><span>Майонез</span><b>180 г</b></li>
+                    <li><span>Зелёный лук</span><b>пучок</b></li>
+                  </ul>
+                  <h4>Приготовление</h4>
+                  <ol class="steps">
+                    <li>Картофель в мундире и морковь отварить (20–25 минут), яйца — вкрутую (9 минут). Остудить.</li>
+                    <li>Всё нарезать мелкими кубиками, добавить горошек, посолить и поперчить.</li>
+                    <li>Заправить майонезом, перемешать и убрать в холодильник на 2–3 часа. Украсить укропом и розочкой из моркови.</li>
+                  </ol>
+                  <p class="tip"><svg class="ico"><use href="#i-bulb"/></svg>Отварите овощи и яйца 30 декабря — утром 31-го останется только нарезать.</p>
+                </div></div></div>
+              </details>
+            </div>
+          </article>
+
+          <article class="dish dish--mini">
+            <div class="dish__media" style="--pos:50% 45%">
+              <img src="images/shuba.jpg" alt="Слоёный салат селёдка под шубой на блюде" width="1100" height="767" loading="lazy">
+              <span class="badge badge--red">классика № 2</span><span class="badge badge--right"><svg class="ico"><use href="#i-clock"/></svg>45 мин</span>
+            </div>
+            <div class="dish__body">
+              <h3>Селёдка под шубой</h3>
+              <p class="dish__meta"><span><svg class="ico"><use href="#i-cal"/></svg>за 2–3 часа до подачи</span></p>
+              <p class="dish__desc">Слоёный салат, который вместе с оливье стал символом новогоднего стола ещё в советские времена.</p>
+              <details>
+                <summary>Рецепт на 5 персон <svg class="ico"><use href="#i-chevron"/></svg></summary>
+                <div class="acc"><div><div class="acc__in">
+                  <h4>Состав</h4>
+                  <ul class="ing">
+                    <li><span>Сельдь слабосолёная (филе)</span><b>350 г</b></li>
+                    <li><span>Свёкла</span><b>2 шт.</b></li>
+                    <li><span>Картофель</span><b>3 шт.</b></li>
+                    <li><span>Морковь</span><b>2 шт.</b></li>
+                    <li><span>Яйца</span><b>4 шт.</b></li>
+                    <li><span>Лук репчатый</span><b>1 шт.</b></li>
+                    <li><span>Майонез</span><b>180 г</b></li>
+                  </ul>
+                  <h4>Приготовление</h4>
+                  <ol class="steps">
+                    <li>Овощи отварить, яйца — вкрутую, остудить. Свёклу, морковь и картофель натереть на крупной тёрке отдельно.</li>
+                    <li>Выложить слоями: картофель → сельдь → лук → морковь → свёкла. Каждый слой чуть подсолить и покрыть сеточкой майонеза.</li>
+                    <li>Лук предварительно ошпарить кипятком — уйдёт горечь. Сверху посыпать тёртым яйцом и убрать в холодильник минимум на 2 часа.</li>
+                  </ol>
+                  <p class="tip"><svg class="ico"><use href="#i-bulb"/></svg>Удобно собирать в разъёмной форме — слои получаются ровными, как у торта.</p>
+                </div></div></div>
+              </details>
+            </div>
+          </article>
+
+          <article class="dish dish--mini">
+            <div class="dish__media">
+              <img src="images/pomegranate-bracelet.jpg" alt="Кольцевой салат гранатовый браслет, украшенный зёрнами граната" width="1100" height="688" loading="lazy">
+              <span class="badge badge--red">праздничный</span><span class="badge badge--right"><svg class="ico"><use href="#i-clock"/></svg>50 мин</span>
+            </div>
+            <div class="dish__body">
+              <h3>Гранатовый браслет</h3>
+              <p class="dish__meta"><span><svg class="ico"><use href="#i-cal"/></svg>за 1–2 часа до подачи</span></p>
+              <p class="dish__desc">Рубиновый венок из курицы, свёклы и грецких орехов — и по цвету идеально подходит Году Огненной Козы.</p>
+              <details>
+                <summary>Рецепт на 5 персон <svg class="ico"><use href="#i-chevron"/></svg></summary>
+                <div class="acc"><div><div class="acc__in">
+                  <h4>Состав</h4>
+                  <ul class="ing">
+                    <li><span>Куриное филе</span><b>300 г</b></li>
+                    <li><span>Свёкла</span><b>2 шт.</b></li>
+                    <li><span>Картофель</span><b>2 шт.</b></li>
+                    <li><span>Морковь</span><b>2 шт.</b></li>
+                    <li><span>Яйца</span><b>3 шт.</b></li>
+                    <li><span>Лук репчатый</span><b>1 шт.</b></li>
+                    <li><span>Грецкие орехи</span><b>70 г</b></li>
+                    <li><span>Гранат</span><b>1–2 шт.</b></li>
+                    <li><span>Майонез</span><b>150 г</b></li>
+                  </ul>
+                  <h4>Приготовление</h4>
+                  <ol class="steps">
+                    <li>В центр блюда поставить стакан. Курицу отварить (15–20 минут), овощи и яйца — сварить и остудить.</li>
+                    <li>Вокруг стакана выкладывать слоями: курица → картофель → лук → орехи → морковь → яйца → свёкла, каждый — с майонезом.</li>
+                    <li>Плотно обсыпать зёрнами граната, аккуратно вытащить стакан и охладить не меньше часа.</li>
+                  </ol>
+                  <p class="tip"><svg class="ico"><use href="#i-bulb"/></svg>Чтобы быстро достать зёрна, разрежьте гранат пополам и постучите ложкой по кожуре.</p>
+                </div></div></div>
+              </details>
+            </div>
+          </article>
+        </div>
+        <p class="classics__note"><svg class="ico"><use href="#i-bulb"/></svg><span>Три классических салата сразу — это больше килограмма картофеля, двенадцать яиц и пол-литра майонеза. Если готовите все три, порции современных салатов уменьшите вдвое: шести салатов на пятерых много даже к Новому году.</span></p>
+      </div></div></div>
+    </details>
+  </div>
+</section>
+
+<!-- ===== ГУСЬ ===== -->
+<section class="section band band--goose" id="goose">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">Горячее · звезда стола</div>
+      <h2>Гусь в духовке с яблоками и черносливом</h2>
+      <p>Ошпарить, сухо замариновать и медленно запечь при 160 °C: хрустящая корочка снаружи, сочное мясо внутри. Рецепт по мотивам «Школы гастронома».</p>
+    </div>
+
+    <div class="goose">
+      <aside class="goose__aside">
+        <figure class="goose__photo reveal">
+          <img src="images/goose.jpg" alt="Румяный запечённый гусь на блюде с жареным картофелем и соусом" width="1200" height="1200" loading="lazy">
+          <div class="steam" aria-hidden="true"><span style="--x:34%;--delay:0s"></span><span style="--x:50%;--delay:1.5s"></span><span style="--x:64%;--delay:3s"></span></div>
+          <figcaption>Таким должен получиться гусь: румяная корочка, вокруг — картофель в гусином жире</figcaption>
+        </figure>
+
+        <div class="facts">
+          <div class="fact reveal"><svg class="ico"><use href="#i-people"/></svg><div><b><span data-c="portions">≈ 7</span></b><span>порций</span></div></div>
+          <div class="fact reveal"><svg class="ico"><use href="#i-clock"/></svg><div><b>12–24 ч</b><span>маринование</span></div></div>
+          <div class="fact reveal"><svg class="ico"><use href="#i-flame"/></svg><div><b><span data-c="oven">3 ч 10 мин</span></b><span>в духовке</span></div></div>
+          <div class="fact reveal"><svg class="ico"><use href="#i-hat"/></svg><div><b>Средне</b><span>сложность</span></div></div>
+        </div>
+
+      </aside>
+
+      <div class="goose__main">
+        <div class="panel reveal">
+          <h3>Ингредиенты</h3>
+          <ul class="ing">
+            <li><span>Гусь, тушка (3,5–4 кг)</span><b>1 шт.</b></li>
+            <li><span>Яблоки кислые (антоновка, «симиренко»)</span><b>5–6 шт.</b></li>
+            <li><span>Чернослив</span><b>100 г</b></li>
+            <li><span>Чеснок</span><b>3 зубчика</b></li>
+            <li><span>Тимьян или майоран</span><b>3–4 веточки</b></li>
+            <li><span>Соль</span><b>1 ч. л. на 1 кг</b></li>
+            <li><span>Перец чёрный</span><b>свежемолотый</b></li>
+            <li><span>Лавровый лист</span><b>2 шт.</b></li>
+            <li><span>Вода для противня</span><b>1,5 стакана</b></li>
+            <li><span>Мёд и горчица (глазурь, по желанию)</span><b>1 ст. л. + 1 ч. л.</b></li>
+          </ul>
+        </div>
+
+        <div class="panel reveal">
+          <h3>Приготовление</h3>
+          <ol class="steps">
+            <li><b>Подготовка (за 1–2 суток).</b> Размораживайте гуся только в холодильнике. Удалите остатки перьев, проверьте брюшко. Отрежьте первую фалангу крыльев, срежьте жир у шеи и брюшка — жир сохраните, он понадобится для гарниров.</li>
+            <li><b>Наколите кожу.</b> Острой вилкой или шпажкой часто проколите кожу на грудке и ножках. Только кожу, не мясо: так выйдет лишний жир, а кожа станет хрустящей.</li>
+            <li><b>Ошпарьте.</b> Опустите гуся в кипящую воду шейкой вниз на 1 минуту, затем вторую половину тушки — ещё на минуту. Кожа стянется и будет плотно облегать мясо. Тщательно обсушите полотенцем.</li>
+            <li><b>Замаринуйте.</b> Натрите гуся солью (1 ч. л. на килограмм) и перцем — снаружи и внутри. Уберите в холодильник минимум на ночь, в идеале — на сутки: сухая кожа даст хрустящую корочку.</li>
+            <li><b>Нафаршируйте.</b> Три яблока нарежьте дольками, сбрызните лимонным соком, смешайте с черносливом, чесноком и тимьяном. Заполните брюшко на две трети — не плотно. Сколите зубочистками или зашейте, свяжите ножки, кончики крыльев оберните фольгой.</li>
+            <li><b>Запеките.</b> Духовка на 220 °C: гусь грудкой вниз на решётке над глубоким противнем с горячей водой. Через 15 минут переверните грудкой вверх, снизьте температуру до 160 °C и запекайте 40 минут на каждый килограмм, поливая вытапливающимся жиром каждые 20 минут. Лишний жир сливайте в миску.</li>
+            <li><b>Румяная корочка.</b> За 30 минут до конца выложите вокруг гуся половинки яблок. Затем поднимите температуру до 200–220 °C на 10–15 минут и следите, чтобы кожа не подгорела. По желанию смажьте грудку мёдом с горчицей.</li>
+            <li><b>Проверьте и дайте отдохнуть.</b> Проколите самую толстую часть ножки: сок прозрачный — гусь готов (термометр покажет 80–85 °C). Накройте фольгой на 15–20 минут. Начинку выложите на блюдо, гуся разделайте.</li>
+          </ol>
+        </div>
+
+        <div class="roast reveal">
+          <h3>Четыре этапа запекания</h3>
+          <div class="roast__bar" id="roast-bar">
+            <div class="roast__seg"><span>220°</span></div>
+            <div class="roast__seg"><span>160 °C · <span data-c="stage2">2 ч 40 мин</span></span></div>
+            <div class="roast__seg"><span>200°</span></div>
+            <div class="roast__seg"><span>Отдых</span></div>
+          </div>
+          <ul class="roast__legend">
+            <li><i style="background:var(--red-2)"></i><b>220 °C, 15 минут</b> — грудкой вниз: кожа быстро схватывается корочкой.</li>
+            <li><i style="background:var(--gold)"></i><b>160 °C, <span data-c="stage2">2 ч 40 мин</span></b> — грудкой вверх, по 40 минут на килограмм. Поливать жиром.</li>
+            <li><i style="background:#f08a2a"></i><b>200–220 °C, 10–15 минут</b> — финальный румянец. От духовки не отходить.</li>
+            <li><i style="background:var(--pine-2)"></i><b>Отдых, 15–20 минут</b> — под фольгой: сок возвращается в мясо.</li>
+          </ul>
+        </div>
+
+        <div class="calc reveal">
+          <h3><svg class="ico"><use href="#i-flame"/></svg>Калькулятор гуся</h3>
+          <div class="calc__row">
+            <div class="calc__ctl">
+              <label for="w-range">Вес тушки <b><span data-c="weight">4</span> кг</b></label>
+              <input type="range" id="w-range" min="2.5" max="6" step="0.5" value="4">
+              <div class="calc__scale"><span>2,5 кг</span><span>6 кг</span></div>
+              <div class="serve">
+                <label for="serve-calc">Подача гуся</label>
+                <select class="serve-select" id="serve-calc" aria-label="Время подачи гуся"></select>
+              </div>
+            </div>
+            <dl>
+              <div><dt>Порций</dt><dd><span data-c="portions">≈ 7</span><small>при богатом столе</small></dd></div>
+              <div><dt>Соль</dt><dd><span data-c="salt">4 ч. л.</span><small data-c="salt-note">≈ 24 г · 1 ч. л. на кг</small></dd></div>
+              <div><dt>В духовке</dt><dd><span data-c="oven">3 ч 10 мин</span><small data-c="oven-note">плюс отдых 15–20 мин</small></dd></div>
+              <div><dt>Фаршировать</dt><dd><span data-c="stuff">17:00</span><small>за 30 минут до духовки</small></dd></div>
+              <div class="calc__start"><dt>Ставьте в духовку</dt><dd><span data-c="start">17:30</span><small data-c="start-note">чтобы подать к 21:00</small></dd></div>
+            </dl>
+          </div>
+        </div>
+
+        <div class="panel panel--gold reveal">
+          <h3>Пять секретов идеального гуся</h3>
+          <ol class="secrets">
+            <li><span><b>Сухая кожа — хрустящая корочка.</b> Не накрывайте гуся в холодильнике плотно: за ночь кожа должна подсохнуть.</span></li>
+            <li><span><b>Прокалывайте только кожу.</b> Если вилка заденет мясо, из него вытечет сок.</span></li>
+            <li><span><b>Решётка или «подушка».</b> Гусь не должен вариться в собственном жиру — решётка над противнем либо подушка из яблок, моркови и лука.</span></li>
+            <li><span><b>Следите за грудкой.</b> Румянится слишком быстро — накройте её полоской фольги и снимите в самом конце.</span></li>
+            <li><span><b>Дайте отдохнуть.</b> 15–20 минут под фольгой — и сок распределится по мясу. Разрезаете сразу — сок окажется на блюде.</span></li>
+          </ol>
+          <p class="tip" style="margin-top:14px"><svg class="ico"><use href="#i-bulb"/></svg><span><b>1 января:</b> из тушки — бульон для солянки или лапши, из мяса — салат и бутерброды с брусничным соусом. Гусиный жир — на жареную картошку.</span></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ГАРНИРЫ ===== -->
+<section class="section" id="garnir">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">Гарниры и соусы</div>
+      <h2>К гусю: картофель, гречка, яблоки и брусника</h2>
+      <p>Главный ингредиент гарниров — гусиный жир с противня. Именно он делает картофель и гречку по-настоящему праздничными.</p>
+    </div>
+
+    <div class="grid">
+      <article class="dish reveal">
+        <div class="dish__media" style="--pos:50% 40%">
+          <img src="images/potatoes.jpg" alt="Запечённый картофель с розмарином на противне" width="880" height="1100" loading="lazy">
+          <span class="badge">гарнир</span><span class="badge badge--right"><svg class="ico"><use href="#i-clock"/></svg>50 мин</span>
+        </div>
+        <div class="dish__body">
+          <h3>Картофель в гусином жире</h3>
+          <p class="dish__meta"><span><svg class="ico"><use href="#i-cal"/></svg>за 65 минут до подачи</span></p>
+          <p class="dish__desc">Картофель, вытопленный жир с противня, розмарин и чеснок. Пока гусь отдыхает под фольгой, духовка занимается только им.</p>
+          <details>
+            <summary>Рецепт на 5 персон <svg class="ico"><use href="#i-chevron"/></svg></summary>
+            <div class="acc"><div><div class="acc__in">
+              <h4>Состав</h4>
+              <ul class="ing">
+                <li><span>Картофель</span><b>1,2 кг</b></li>
+                <li><span>Гусиный жир</span><b>3–4 ст. л.</b></li>
+                <li><span>Чеснок</span><b>3 зубчика</b></li>
+                <li><span>Розмарин</span><b>1 веточка</b></li>
+                <li><span>Соль крупная</span><b>по вкусу</b></li>
+              </ul>
+              <h4>Приготовление</h4>
+              <ol class="steps">
+                <li>Картофель очистить, разрезать на 2–4 части и отварить 8–10 минут в подсоленной воде. Слить и встряхнуть в кастрюле — края станут шероховатыми.</li>
+                <li>Выложить на противень с гусиным жиром, солью, чесноком и розмарином, перемешать.</li>
+                <li>Запекать 40–45 минут при 200–220 °C до золотистой корочки, один раз перевернуть.</li>
+              </ol>
+              <p class="tip"><svg class="ico"><use href="#i-bulb"/></svg>Дольки можно положить на нижний уровень под гуся — они пропитаются его жиром сами.</p>
+            </div></div></div>
+          </details>
+        </div>
+      </article>
+
+      <article class="dish reveal">
+        <div class="dish__media" style="--pos:42% 50%">
+          <img src="images/buckwheat.jpg" alt="Гречка с грибами и луком в глиняном горшочке" width="1200" height="800" loading="lazy">
+          <span class="badge">гарнир</span><span class="badge badge--right"><svg class="ico"><use href="#i-clock"/></svg>35 мин</span>
+        </div>
+        <div class="dish__body">
+          <h3>Гречка с грибами и луком</h3>
+          <p class="dish__meta"><span><svg class="ico"><use href="#i-cal"/></svg>крупу сварить заранее</span></p>
+          <p class="dish__desc">Классическая пара к гусю — рассыпчатая гречка. Лук и грибы обжариваются на гусином жире, поэтому вкус получается по-настоящему праздничным.</p>
+          <details>
+            <summary>Рецепт на 5 персон <svg class="ico"><use href="#i-chevron"/></svg></summary>
+            <div class="acc"><div><div class="acc__in">
+              <h4>Состав</h4>
+              <ul class="ing">
+                <li><span>Гречка</span><b>300 г</b></li>
+                <li><span>Грибы (шампиньоны или лесные)</span><b>400 г</b></li>
+                <li><span>Лук репчатый</span><b>2 шт.</b></li>
+                <li><span>Гусиный жир</span><b>2 ст. л.</b></li>
+                <li><span>Масло сливочное</span><b>1 ст. л.</b></li>
+                <li><span>Тимьян, соль</span><b>по вкусу</b></li>
+              </ul>
+              <h4>Приготовление</h4>
+              <ol class="steps">
+                <li>Гречку прокалить на сухой сковороде 2–3 минуты, залить 600 мл кипятка, посолить и варить под крышкой 15–17 минут.</li>
+                <li>Лук обжарить на гусином жире до золотистого цвета, добавить грибы пластинками и жарить ещё 10 минут.</li>
+                <li>Соединить с гречкой, добавить сливочное масло и потомить под крышкой 5 минут.</li>
+              </ol>
+              <p class="tip"><svg class="ico"><use href="#i-bulb"/></svg>В горшочках гречка получается ещё ароматнее: потомите её в духовке 15 минут.</p>
+            </div></div></div>
+          </details>
+        </div>
+      </article>
+
+      <article class="dish reveal">
+        <div class="dish__media">
+          <img src="images/baked-apples.jpg" alt="Печёные яблоки с мёдом, орехами и изюмом в керамической форме" width="1200" height="675" loading="lazy">
+          <span class="badge badge--green">гарнир и десерт</span><span class="badge badge--right"><svg class="ico"><use href="#i-clock"/></svg>40 мин</span>
+        </div>
+        <div class="dish__body">
+          <h3>Печёные яблоки с мёдом и брусникой</h3>
+          <p class="dish__meta"><span><svg class="ico"><use href="#i-cal"/></svg>поставить, когда гусь отдыхает</span></p>
+          <p class="dish__desc">Кислые яблоки с орехами, мёдом и брусникой: тёплыми — к гусю, остывшими со сливками или мороженым — на десерт.</p>
+          <details>
+            <summary>Рецепт на 5 персон <svg class="ico"><use href="#i-chevron"/></svg></summary>
+            <div class="acc"><div><div class="acc__in">
+              <h4>Состав</h4>
+              <ul class="ing">
+                <li><span>Яблоки</span><b>5 шт.</b></li>
+                <li><span>Грецкие орехи</span><b>50 г</b></li>
+                <li><span>Мёд</span><b>3 ст. л.</b></li>
+                <li><span>Брусника или клюква</span><b>2 ст. л.</b></li>
+                <li><span>Масло сливочное</span><b>30 г</b></li>
+                <li><span>Корица</span><b>по вкусу</b></li>
+              </ul>
+              <h4>Приготовление</h4>
+              <ol class="steps">
+                <li>У яблок срезать крышечки и удалить сердцевину, оставив донышко.</li>
+                <li>Начинить орехами, ягодами и мёдом, добавить кусочек масла и щепотку корицы.</li>
+                <li>Запекать 25–30 минут при 180 °C. Подавать тёплыми.</li>
+              </ol>
+              <p class="tip"><svg class="ico"><use href="#i-bulb"/></svg>Поставьте яблоки в духовку, когда гусь уже отдыхает, — к чаю они поспеют сами.</p>
+            </div></div></div>
+          </details>
+        </div>
+      </article>
+
+      <article class="dish reveal">
+        <div class="dish__media">
+          <img src="images/lingonberry-sauce.jpg" alt="Брусничный соус в красном керамическом соуснике" width="1100" height="619" loading="lazy">
+          <span class="badge">соус</span><span class="badge badge--right"><svg class="ico"><use href="#i-clock"/></svg>15 мин</span>
+        </div>
+        <div class="dish__body">
+          <h3>Брусничный соус</h3>
+          <p class="dish__meta"><span><svg class="ico"><use href="#i-cal"/></svg>за 2–3 дня</span></p>
+          <p class="dish__desc">Кисло-сладкий соус, без которого гуся не подают ни в России, ни в Скандинавии. Готовится за 15 минут и ждёт праздника в холодильнике.</p>
+          <details>
+            <summary>Рецепт на 5 персон <svg class="ico"><use href="#i-chevron"/></svg></summary>
+            <div class="acc"><div><div class="acc__in">
+              <h4>Состав</h4>
+              <ul class="ing">
+                <li><span>Брусника (или клюква)</span><b>250 г</b></li>
+                <li><span>Сахар</span><b>3 ст. л.</b></li>
+                <li><span>Вода</span><b>50 мл</b></li>
+                <li><span>Апельсиновая цедра</span><b>с 1 апельсина</b></li>
+                <li><span>Корица и гвоздика</span><b>по щепотке</b></li>
+              </ul>
+              <h4>Приготовление</h4>
+              <ol class="steps">
+                <li>Ягоды засыпать сахаром, добавить воду, цедру и пряности, довести до кипения.</li>
+                <li>Варить 8–10 минут, пока ягоды не начнут лопаться.</li>
+                <li>По желании пробить блендером. Остудить и хранить в банке в холодильнике до 3 дней.</li>
+              </ol>
+              <p class="tip"><svg class="ico"><use href="#i-bulb"/></svg>Пробуйте: соус должен быть кисло-сладким. Клюква кислее брусники — сахара может понадобиться больше.</p>
+            </div></div></div>
+          </details>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== НАПИТКИ ===== -->
+<section class="section" id="napitki">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">Напитки</div>
+      <h2>Тост, тепло и витамины</h2>
+      <p>Шампанское — под бой курантов, глинтвейн — чтобы согреться, морс — для детей и тех, кто за рулём. Всё, кроме шампанского, готовится за 20 минут.</p>
+    </div>
+
+    <div class="grid">
+      <article class="dish reveal">
+        <div class="dish__media dish__media--art">
+          <div class="glass-wrap">
+            <svg class="glass" viewBox="0 0 200 200" aria-hidden="true">
+              <defs>
+                <linearGradient id="p-wine" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe9a6"/><stop offset="1" stop-color="#e8b84a"/></linearGradient>
+                <linearGradient id="p-glassg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".4"/><stop offset=".5" stop-color="#fff" stop-opacity=".06"/><stop offset="1" stop-color="#fff" stop-opacity=".34"/></linearGradient>
+              </defs>
+              <path d="M70 20h60l-5 64c-1 14-11 24-25 24s-24-10-25-24z" fill="url(#p-glassg)" stroke="rgba(255,255,255,.75)" stroke-width="2"/>
+              <path d="M73 40h54l-4 44c-1 12-10 21-23 21s-22-9-23-21z" fill="url(#p-wine)" opacity=".94"/>
+              <g class="bubbles" fill="#fff" opacity=".9">
+                <circle cx="88" cy="96" r="2.2" style="--d:0s"/><circle cx="104" cy="99" r="1.5" style="--d:.5s"/>
+                <circle cx="96" cy="101" r="1.9" style="--d:1.1s"/><circle cx="112" cy="97" r="1.3" style="--d:1.7s"/>
+                <circle cx="84" cy="99" r="1.4" style="--d:2.3s"/><circle cx="116" cy="101" r="2" style="--d:2.8s"/>
+                <circle cx="100" cy="98" r="1.2" style="--d:1.4s"/><circle cx="92" cy="95" r="1.6" style="--d:3s"/>
+              </g>
+              <path d="M98 108h4v60h-4z" fill="rgba(255,255,255,.75)"/>
+              <path d="M72 174c0-5 17-8 28-8s28 3 28 8-56 5-56 0z" fill="rgba(255,255,255,.75)"/>
+            </svg>
+            <span class="spark spark--1"><svg viewBox="0 0 24 24"><path d="M12 2l2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z" fill="currentColor"/></svg></span>
+            <span class="spark spark--2"><svg viewBox="0 0 24 24"><path d="M12 2l2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z" fill="currentColor"/></svg></span>
+            <span class="spark spark--3"><svg viewBox="0 0 24 24"><path d="M12 2l2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z" fill="currentColor"/></svg></span>
+            <span class="spark spark--4"><svg viewBox="0 0 24 24"><path d="M12 2l2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z" fill="currentColor"/></svg></span>
+          </div>
+          <span class="badge">к тосту</span>
+        </div>
+        <div class="dish__body">
+          <h3>Шампанское или игристое</h3>
+          <p class="dish__meta"><span><svg class="ico"><use href="#i-cal"/></svg>охладить с утра</span></p>
+          <p class="dish__desc">Классика — полусладкое. Но к гусю с брусничным соусом лучше брют: кислотность и пузырьки отлично справляются с жирным мясом.</p>
+          <details>
+            <summary>Сколько и как подать <svg class="ico"><use href="#i-chevron"/></svg></summary>
+            <div class="acc"><div><div class="acc__in">
+              <h4>Сколько брать</h4>
+              <ul class="ing">
+                <li><span>Бутылка 0,75 л</span><b>6 бокалов</b></li>
+                <li><span>На пятерых взрослых</span><b>2 бутылки</b></li>
+                <li><span>Для детей</span><b>безалкогольное игристое</b></li>
+              </ul>
+              <h4>Как подать</h4>
+              <ol class="steps">
+                <li>Охладить: 3–4 часа в холодильнике или 20–30 минут в ведёрке со льдом и водой. Температура подачи — 6–8 °C.</li>
+                <li>Открывать, придерживая пробку полотенцем и поворачивая бутылку, а не пробку.</li>
+                <li>Бокал — высокий и узкий. Наливать на две трети: так игра пузырьков держится дольше.</li>
+              </ol>
+              <p class="tip"><svg class="ico"><use href="#i-bulb"/></svg>Тёплое игристое быстро выдыхается и пенится — не ставьте бутылку рядом с плитой и батареей.</p>
+            </div></div></div>
+          </details>
+        </div>
+      </article>
+
+      <article class="dish reveal">
+        <div class="dish__media">
+          <img src="images/mulled-wine.jpg" alt="Глинтвейн в стеклянной кружке с апельсином, клюквой и корицей" width="667" height="1000" loading="lazy">
+          <span class="badge badge--red">согревает</span><span class="badge badge--right"><svg class="ico"><use href="#i-clock"/></svg>20 мин</span>
+        </div>
+        <div class="dish__body">
+          <h3>Глинтвейн</h3>
+          <p class="dish__meta"><span><svg class="ico"><use href="#i-cal"/></svg>прогреть за 20 минут до подачи</span></p>
+          <p class="dish__desc">Аромат корицы, апельсина и гвоздики — запах новогодних ярмарок. Прогреваем, но не кипятим: иначе уйдёт и аромат, и алкоголь.</p>
+          <details>
+            <summary>Рецепт на 4–5 бокалов <svg class="ico"><use href="#i-chevron"/></svg></summary>
+            <div class="acc"><div><div class="acc__in">
+              <h4>Состав</h4>
+              <ul class="ing">
+                <li><span>Вино красное сухое</span><b>1 бутылка (0,75 л)</b></li>
+                <li><span>Апельсин</span><b>1 шт.</b></li>
+                <li><span>Мандарины</span><b>3 шт.</b></li>
+                <li><span>Корица</span><b>2 палочки</b></li>
+                <li><span>Гвоздика</span><b>5 бутонов</b></li>
+                <li><span>Бадьян</span><b>1–2 звездочки</b></li>
+                <li><span>Мёд</span><b>2 ст. л.</b></li>
+                <li><span>Имбирь</span><b>20 г</b></li>
+              </ul>
+              <h4>Приготовление</h4>
+              <ol class="steps">
+                <li>С апельсина снять цедру и выжать сок. Мандарины нарезать дольками.</li>
+                <li>Вино, сок, цедру, фрукты и специи прогреть на слабом огне до 70–80 °C, не доводя до кипения.</li>
+                <li>Снять с огня, добавить мёд, накрыть и дать настояться 10–15 минут. Разлить через ситечко.</li>
+              </ol>
+              <p class="tip"><svg class="ico"><use href="#i-bulb"/></svg>Детская версия — на виноградном или вишнёвом соке с теми же специями.</p>
+            </div></div></div>
+          </details>
+        </div>
+      </article>
+
+      <article class="dish reveal">
+        <div class="dish__media">
+          <img src="images/cranberry-mors.jpg" alt="Клюквенный морс в стеклянной кружке с ягодами" width="600" height="900" loading="lazy">
+          <span class="badge badge--green">для всех</span><span class="badge badge--right"><svg class="ico"><use href="#i-clock"/></svg>15 мин</span>
+        </div>
+        <div class="dish__body">
+          <h3>Клюквенный морс</h3>
+          <p class="dish__meta"><span><svg class="ico"><use href="#i-cal"/></svg>сварить 30 декабря</span></p>
+          <p class="dish__desc">Рубиновый морс с дольками апельсина — для детей, водителей и всех, кто не пьёт алкоголь. Витамины как раз к сезону.</p>
+          <details>
+            <summary>Рецепт на 1,5 литра <svg class="ico"><use href="#i-chevron"/></svg></summary>
+            <div class="acc"><div><div class="acc__in">
+              <h4>Состав</h4>
+              <ul class="ing">
+                <li><span>Клюква</span><b>300 г</b></li>
+                <li><span>Сахар или мёд</span><b>100 г</b></li>
+                <li><span>Вода</span><b>1,5 л</b></li>
+                <li><span>Апельсин</span><b>1 шт.</b></li>
+                <li><span>Корица</span><b>1 палочка</b></li>
+              </ul>
+              <h4>Приготовление</h4>
+              <ol class="steps">
+                <li>Ягоды размять и отжать сок через марлю.</li>
+                <li>Жмых залить кипятком, проварить 5 минут и процедить.</li>
+                <li>Смешать с соком, добавить сахар и охладить. Подавать с дольками апельсина и палочкой корицы.</li>
+              </ol>
+              <p class="tip"><svg class="ico"><use href="#i-bulb"/></svg>Из замороженной клюквы морс получается не хуже — она так же яркая и кислая.</p>
+            </div></div></div>
+          </details>
+        </div>
+      </article>
+
+      <article class="dish dish--tip reveal">
+        <svg class="ico tip__bg" aria-hidden="true"><use href="#i-snow"/></svg>
+        <div class="dish__body">
+          <span class="tip__ico"><svg class="ico"><use href="#i-people"/></svg></span>
+          <h3>Сколько напитков нужно</h3>
+          <p>На пятерых: 2 бутылки игристого (по 3 бокала на взрослого), 1 бутылка вина на глинтвейн, 1,5–2 литра морса и столько же воды. Безалкогольного игристого для детей — 1–2 бутылки.</p>
+          <p>Один из гостей не пьёт алкоголь совсем? Морса и «детского шампанского» должно хватить и на тост под куранты.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ДЕСЕРТ ===== -->
+<section class="section" id="desert">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">Десерт</div>
+      <h2>Мандарины — обязательно</h2>
+      <p>Торт без выпечки, пряничные козлики и много мандаринов. Всё готовится накануне, чтобы 31 декабря духовка была занята только гусём.</p>
+    </div>
+
+    <div class="grid">
+      <article class="dish reveal">
+        <div class="dish__media">
+          <img src="images/mandarin-cheesecake.jpg" alt="Мандариновый чизкейк с желе из мандариновых долек" width="1100" height="776" loading="lazy">
+          <span class="badge badge--green">без выпечки</span><span class="badge badge--right"><svg class="ico"><use href="#i-clock"/></svg>40 мин</span>
+        </div>
+        <div class="dish__body">
+          <h3>Мандариновый чизкейк с желе</h3>
+          <p class="dish__meta"><span><svg class="ico"><use href="#i-cal"/></svg>приготовить 30 декабря</span></p>
+          <p class="dish__desc">Сливочный чизкейк с дольками мандаринов под янтарным желе. Освобождает духовку 31-го для гуся.</p>
+          <details>
+            <summary>Рецепт на 5 персон <svg class="ico"><use href="#i-chevron"/></svg></summary>
+            <div class="acc"><div><div class="acc__in">
+              <h4>Состав · форма 20–22 см</h4>
+              <ul class="ing">
+                <li><span>Печенье песочное</span><b>250 г</b></li>
+                <li><span>Масло сливочное</span><b>100 г</b></li>
+                <li><span>Сливочный сыр</span><b>600 г</b></li>
+                <li><span>Сливки 33–35%</span><b>200 мл</b></li>
+                <li><span>Сахарная пудра</span><b>100 г</b></li>
+                <li><span>Желатин</span><b>20 г</b></li>
+                <li><span>Мандарины</span><b>6–8 шт.</b></li>
+                <li><span>Сок мандариновый</span><b>500 мл</b></li>
+              </ul>
+              <h4>Приготовление</h4>
+              <ol class="steps">
+                <li>Печенье раскрошить, смешать с растопленным маслом и утрамбовать в форму. Убрать в холодильник на 20 минут.</li>
+                <li>10 г желатина распустить в 100 мл тёплого сока. Сыр взбить с пудрой и сливками, ввести желатин и вылить на корж. Сверху — дольки мандаринов, в холодильник на 3–4 часа.</li>
+                <li>Оставшийся желатин распустить в 400 мл сока с 2 ст. л. сахара, остудить и аккуратно вылить на застывший чизкейк. Ещё 2–3 часа в холодильнике.</li>
+              </ol>
+              <p class="tip"><svg class="ico"><use href="#i-bulb"/></svg>Достаньте за 20–30 минут до подачи, а нож ополаскивайте в горячей воде — разрезы будут ровными.</p>
+            </div></div></div>
+          </details>
+        </div>
+      </article>
+
+      <article class="dish reveal">
+        <div class="dish__media">
+          <img src="images/gingerbread.jpg" alt="Имбирные пряники с белой глазурью в подарочной коробке" width="1200" height="794" loading="lazy">
+          <span class="badge badge--red">вместе с детьми</span><span class="badge badge--right"><svg class="ico"><use href="#i-clock"/></svg>1 час</span>
+        </div>
+        <div class="dish__body">
+          <h3>Пряничные козёлки</h3>
+          <p class="dish__meta"><span><svg class="ico"><use href="#i-cal"/></svg>тесто — 30 декабря, печь — 31-го утром</span></p>
+          <p class="dish__desc">Имбирные пряники в виде маленьких козликов — съедобные сувениры года. Расписывать их глазурью 31 декабря — лучшее занятие для детей, пока взрослые возятся с гусём.</p>
+          <details>
+            <summary>Рецепт на 15–20 шт. <svg class="ico"><use href="#i-chevron"/></svg></summary>
+            <div class="acc"><div><div class="acc__in">
+              <h4>Состав</h4>
+              <ul class="ing">
+                <li><span>Мука</span><b>400 г</b></li>
+                <li><span>Мёд</span><b>150 г</b></li>
+                <li><span>Масло сливочное</span><b>100 г</b></li>
+                <li><span>Сахар</span><b>100 г</b></li>
+                <li><span>Яйца</span><b>2 шт.</b></li>
+                <li><span>Корица молотая</span><b>1 ч. л.</b></li>
+                <li><span>Имбирь молотый</span><b>1 ч. л.</b></li>
+                <li><span>Сода</span><b>1 ч. л.</b></li>
+                <li><span>Для глазури: пудра сахарная и белок</span><b>100 г + 1 шт.</b></li>
+              </ul>
+              <h4>Приготовление</h4>
+              <ol class="steps">
+                <li>Мёд, сахар и масло растопить, остудить, вмешать яйца и специи.</li>
+                <li>Добавить муку с содой, вымесить и убрать тесто в холодильник на 1–2 часа.</li>
+                <li>Раскатать в пласт 5–7 мм, вырезать козликов по бумажному шаблону и выпекать 10–12 минут при 180 °C.</li>
+                <li>Остудить и расписать глазурью (пудра с белком) из кондитерского шприца или пакетика с надрезанным уголком.</li>
+              </ol>
+              <p class="tip"><svg class="ico"><use href="#i-bulb"/></svg>Шаблон козлика нарисуйте с ребёнком на картоне — вырезать по нему куда интереснее.</p>
+            </div></div></div>
+          </details>
+        </div>
+      </article>
+
+      <article class="dish reveal">
+        <div class="dish__media" style="--pos:84% 50%">
+          <img src="images/appetizers-table.jpg" alt="Ёлочка из мандаринов и винограда в центре новогоднего стола" width="1200" height="675" loading="lazy">
+          <span class="badge">атрибут</span><span class="badge badge--right"><svg class="ico"><use href="#i-clock"/></svg>10 мин</span>
+        </div>
+        <div class="dish__body">
+          <h3>Мандарины и «ёлочка» из фруктов</h3>
+          <p class="dish__meta"><span><svg class="ico"><use href="#i-cal"/></svg>собрать перед подачей десерта</span></p>
+          <p class="dish__desc">Без мандаринов Нового года не бывает. Из них собирается съедобная ёлочка — центральная композиция стола.</p>
+          <details>
+            <summary>Как собрать <svg class="ico"><use href="#i-chevron"/></svg></summary>
+            <div class="acc"><div><div class="acc__in">
+              <h4>Состав</h4>
+              <ul class="ing">
+                <li><span>Мандарины</span><b>1 кг</b></li>
+                <li><span>Виноград</span><b>300 г</b></li>
+                <li><span>Апельсины</span><b>3 шт.</b></li>
+                <li><span>Розмарин</span><b>2–3 веточки</b></li>
+                <li><span>Шпажка или конус</span><b>1 шт.</b></li>
+              </ul>
+              <h4>Приготовление</h4>
+              <ol class="steps">
+                <li>На подставку установить шпажку или бумажный конус.</li>
+                <li>Нанизывать мандарины ярусами — от крупных внизу к мелким сверху, прокладывая виноградом и розмарином.</li>
+                <li>Сверху закрепить звезду из жёлтого перца или печенья.</li>
+              </ol>
+              <p class="tip"><svg class="ico"><use href="#i-bulb"/></svg>Апельсин, увитый лентой и утыканный бутонами гвоздики, — старинное украшение «помандар». Он наполнит комнату пряным ароматом.</p>
+            </div></div></div>
+          </details>
+        </div>
+      </article>
+
+      <article class="dish dish--tip reveal">
+        <svg class="ico tip__bg" aria-hidden="true"><use href="#i-snow"/></svg>
+        <div class="dish__body">
+          <span class="tip__ico"><svg class="ico"><use href="#i-mandarin"/></svg></span>
+          <h3>Правило одного торта</h3>
+          <p>Десерт — один, зато с историей. Фрукты и конфеты — по краям стола в вазах: к ним возвращаются весь вечер.</p>
+          <p>Торт подавайте после боя курантов, когда хочется сладкого. Пряничные козлики можно повесить на ёлку на ленточках — до чаепития они точно не долежат.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ПЛАН ===== -->
+<section class="section" id="plan">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">План</div>
+      <h2>31 декабря без паники</h2>
+      <p>Выберите время подачи горячего — расписание пересчитается само: когда фаршировать гуся, когда ставить его в духовку и в какую минуту доставать шампанское.</p>
+    </div>
+
+    <div class="plan">
+      <div class="plan__ctrl reveal">
+        <h3>Когда подаём горячего?</h3>
+        <p>Расписание пересчитается под вес тушки и время подачи.</p>
+        <div class="serve">
+          <label for="serve-plan">Подача гуся</label>
+          <select class="serve-select" id="serve-plan" aria-label="Время подачи гуся"></select>
+        </div>
+        <div class="w-row">
+          <span>Вес тушки</span>
+          <div class="stepper stepper--sm">
+            <button type="button" id="w-minus" aria-label="Тушка легче"><svg class="ico"><use href="#i-minus"/></svg></button>
+            <output id="w-out" for="w-minus w-plus">4 кг</output>
+            <button type="button" id="w-plus" aria-label="Тушка тяжелее"><svg class="ico"><use href="#i-plus"/></svg></button>
+          </div>
+        </div>
+        <p class="plan__note">Отмечайте выполненное — отметки сохранятся в браузере.</p>
+      </div>
+      <div class="timeline reveal" id="timeline"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ПОКУПКИ ===== -->
+<section class="section" id="pokupki">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">Список покупок</div>
+      <h2>Всё в одном списке</h2>
+      <p>Количество пересчитывается под вашу компанию — по умолчанию на 5 человек. Отмечайте купленное: список запомнится, его можно скопировать и взять с собой в магазин.</p>
+    </div>
+
+    <div class="shop-top reveal">
+      <div class="stepper">
+        <button type="button" id="p-minus" aria-label="На одного человека меньше"><svg class="ico"><use href="#i-minus"/></svg></button>
+        <output id="p-out" for="p-minus p-plus">5 человек</output>
+        <button type="button" id="p-plus" aria-label="На одного человека больше"><svg class="ico"><use href="#i-plus"/></svg></button>
+      </div>
+      <div class="shop-progress"><span id="shop-progress-text">Куплено 0 из 0</span><span class="shop-progress__bar"><i id="shop-progress-bar"></i></span></div>
+      <div class="shop-actions">
+        <button class="btn btn--gold btn--sm" type="button" id="copy-btn"><svg class="ico"><use href="#i-copy"/></svg>Скопировать список</button>
+        <button class="btn btn--ghost btn--sm" type="button" id="checkall-btn"><svg class="ico"><use href="#i-check"/></svg>Отметить всё</button>
+      </div>
+    </div>
+    <div class="shop-cols reveal" id="shop-list"></div>
+  </div>
+</section>
+
+<!-- ===== СЕРВИРОВКА ===== -->
+<section class="section" id="stol">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">Сервировка и традиции</div>
+      <h2>Как накрыть стол и что не забыть</h2>
+      <p>Пять правил сервировки, традиции новогодней ночи и идеи подачи — от звёздных канапе до столика у телевизора.</p>
+    </div>
+
+    <div class="serving">
+      <figure class="serving__photo reveal">
+        <img src="images/table-setting.jpg" alt="Новогодняя сервировка: свечи, шишки, еловые ветки и золотые шары" width="1400" height="933" loading="lazy">
+        <figcaption>Низкая композиция по центру: гости видят друг друга через стол</figcaption>
+      </figure>
+      <div class="serving__list">
+        <div class="rule reveal"><span class="rule__ico"><svg class="ico"><use href="#i-candle"/></svg></span><div><b>Цвета и композиция</b><p>Красный, золото и зелень ели. По центру — низкая композиция из веток, шишек и мандаринов; свечи — только в устойчивых подсвечниках.</p></div></div>
+        <div class="rule reveal"><span class="rule__ico"><svg class="ico"><use href="#i-flame"/></svg></span><div><b>Тёплое — на тёплых тарелках</b><p>Мясо остывает быстрее, чем кажется. Прогрейте тарелки для горячего, а гуся разделайте на кухне или во главе стола.</p></div></div>
+        <div class="rule reveal"><span class="rule__ico"><svg class="ico"><use href="#i-spoon"/></svg></span><div><b>Порядок подачи</b><p>Закуски и салаты — на столе к приходу гостей. Горячие закуски с креветками и осьминогами — за 20 минут до горячего. Торт и мандарины — после боя курантов.</p></div></div>
+        <div class="rule reveal"><span class="rule__ico"><svg class="ico"><use href="#i-people"/></svg></span><div><b>Детям — свои бокалы</b><p>Безалкогольное игристое в высоких бокалах, чтобы тост под куранты был на равных. Бенгальские огни — только со взрослыми.</p></div></div>
+        <div class="rule reveal"><span class="rule__ico"><svg class="ico"><use href="#i-bell"/></svg></span><div><b>Свечи и мишура — подальше друг от друга</b><p>Открытый огонь — не рядом с хвоей, мишурой и дождиком. Бенгальские огни лучше зажигать на улице или вдали от ёлки.</p></div></div>
+      </div>
+    </div>
+
+    <h3 class="sub reveal">Традиции новогодней ночи</h3>
+    <div class="trad">
+      <div class="trad__item reveal"><svg class="ico"><use href="#i-mandarin"/></svg><b>Оливье и мандарины</b><p>Тот самый вкус Нового года: салат оливье и мандарины стали символом праздника ещё в советские времена.</p></div>
+      <div class="trad__item reveal"><svg class="ico"><use href="#i-tv"/></svg><b>«Ирония судьбы»</b><p>Фильм, который 31 декабря смотрит почти вся страна, — уже почти полвека.</p></div>
+      <div class="trad__item reveal"><svg class="ico"><use href="#i-clock"/></svg><b>Куранты и желание</b><p>В 23:55 страна затихает у экранов: обращение президента, бой курантов, желание под двенадцатый удар.</p></div>
+      <div class="trad__item reveal"><svg class="ico"><use href="#i-goose"/></svg><b>Гусь с яблоками</b><p>Блюдо с долгой историей: в России его традиционно подавали к Рождеству и большим семейным праздникам.</p></div>
+      <div class="trad__item reveal"><svg class="ico"><use href="#i-gift"/></svg><b>Старый Новый год</b><p>В ночь с 13 на 14 января стол накрывают повторно — как раз пригодится оставшийся гусь.</p></div>
+    </div>
+
+    <h3 class="sub reveal">Идеи подачи</h3>
+    <div class="gallery">
+      <figure class="reveal"><img src="images/tartlets.jpg" alt="Салат в песочных тарталетках с укропом" width="1200" height="600" loading="lazy"><figcaption>Салат в тарталетках<small>порционно — не нужно раскладывать по тарелкам; подойдёт и классический оливье</small></figcaption></figure>
+      <figure class="reveal"><img src="images/caviar-board.jpg" alt="Бутерброды с красной икрой на деревянной доске" width="1100" height="733" loading="lazy"><figcaption>Икра на ржаных тостах<small>треугольники — как маленькие ёлочки</small></figcaption></figure>
+      <figure class="reveal"><img src="images/goose-candles.jpg" alt="Праздничный стол с жареной птицей, золотыми свечами и бокалами" width="787" height="1051" loading="lazy"><figcaption>Свечи и золото<small>тёмная скатерть, много огня — и стол праздничный</small></figcaption></figure>
+      <figure class="reveal"><img src="images/retro-table.jpg" alt="Небольшой праздничный стол у ретро-телевизора с бокалами шампанского" width="1100" height="824" loading="lazy"><figcaption>Столик у телевизора<small>чтобы смотреть «Иронию судьбы» с комфортом</small></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===== подвал ===== -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__in reveal">
+      <span class="foot-tree"><svg class="tree" viewBox="0 0 120 170" aria-hidden="true"><use href="#p-tree"/></svg></span>
+      <div>
+        <p class="footer__script">С Новым годом, с новым счастьем!</p>
+        <p class="footer__text">Пусть гусь получится румяным, салатов хватит на всех, а бой курантов застанет всю семью за одним столом.</p>
+      </div>
+      <span class="foot-tree foot-tree--flip"><svg class="tree" viewBox="0 0 120 170" aria-hidden="true"><use href="#p-tree"/></svg></span>
+    </div>
+    <p class="credits">Фото найдены через поиск изображений и используются как иллюстрации блюд; права принадлежат их авторам (House &amp; Garden, Edenmoor, Hoff, «Школа гастронома», 1000.menu, The Fabled Alchemist и др.). Рецепт гуся — по мотивам «Школы гастронома», gastronom.ru.</p>
+  </div>
+</footer>
+
+<!-- ===== плавающие кнопки ===== -->
+<div class="dock" role="toolbar" aria-label="Управление анимациями и печатью">
+  <button class="dock__btn is-on" id="snow-btn" type="button" data-tip="Снег: включён" aria-pressed="true" aria-label="Снег"><svg class="ico"><use href="#i-snow"/></svg></button>
+  <button class="dock__btn" id="fw-btn" type="button" data-tip="Запустить салют" aria-label="Запустить салют"><svg class="ico"><use href="#i-firework"/></svg></button>
+  <button class="dock__btn" id="chimes-btn" type="button" data-tip="Бой курантов" aria-label="Бой курантов"><svg class="ico"><use href="#i-bell"/></svg></button>
+  <button class="dock__btn" id="print-btn" type="button" data-tip="Распечатать меню" aria-label="Распечатать меню"><svg class="ico"><use href="#i-print"/></svg></button>
+</div>
+
+<!-- ===== бой курантов ===== -->
+<div class="chimes" id="chimes" role="dialog" aria-modal="true" aria-label="Бой курантов">
+  <button class="chimes__close" id="chimes-close" type="button" aria-label="Закрыть"><svg class="ico"><use href="#i-close"/></svg></button>
+  <div class="chimes__in">
+    <svg class="clock" viewBox="0 0 200 200" aria-hidden="true">
+      <circle cx="100" cy="100" r="97" fill="#c98a2e"/>
+      <circle cx="100" cy="100" r="90" fill="#fdf6e3"/>
+      <g id="clock-ticks" stroke="#0a1628" stroke-linecap="round"></g>
+      <line class="clock__hand clock__hand--h" x1="100" y1="100" x2="100" y2="58"/>
+      <line class="clock__hand clock__hand--m" x1="100" y1="100" x2="100" y2="30"/>
+      <circle cx="100" cy="100" r="5" fill="#c8102e"/>
+    </svg>
+    <div class="chimes__num" id="chimes-num">&nbsp;</div>
+    <div class="chimes__title" id="chimes-title">Бой курантов</div>
+  </div>
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
